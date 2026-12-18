@@ -30,11 +30,11 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 
 for mingw_cand in [
-    r"C:\Users\josep\AppData\Local\Microsoft\WinGet\Packages\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\mingw64\bin",
+    os.environ.get("MINGW_BIN", ""),
     r"C:\msys64\ucrt64\bin",
     r"C:\mingw64\bin",
 ]:
-    if os.path.isdir(mingw_cand):
+    if mingw_cand and os.path.isdir(mingw_cand):
         try:
             os.add_dll_directory(mingw_cand)
         except OSError:

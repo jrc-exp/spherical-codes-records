@@ -1,21 +1,46 @@
 {
   "audit_date": "2026-12-18",
-  "total_certified_records": 579,
+  "table_snapshot_rows_d3_to_d32": 17145,
+  "table_snapshot_rows_total": 17147,
+  "total_table_entries_improved": 579,
+  "strictly_non_redundant_codes": 243,
+  "cascade_implied_entries": 336,
   "by_dimension": {
-    "3": 183,
-    "4": 90,
-    "5": 118,
-    "6": 188
+    "3": {
+      "table_entries_improved": 183,
+      "non_redundant_codes": 178
+    },
+    "4": {
+      "table_entries_improved": 90,
+      "non_redundant_codes": 22
+    },
+    "5": {
+      "table_entries_improved": 118,
+      "non_redundant_codes": 18
+    },
+    "6": {
+      "table_entries_improved": 188,
+      "non_redundant_codes": 25
+    }
   },
-  "by_previous_holder": {
-    "Chance Kremer": 453,
-    "Vadim Borisov": 81,
+  "by_previous_holder_all": {
+    "Chance Kremer": 411,
+    "Vadim Borisov": 130,
     "Junsik Back": 13,
     "Henry Cohn": 11,
-    "(omitted/dominated)": 9,
     "Ilmari Vahteristo": 8,
     "Antoine Jay": 2,
+    "(omitted/dominated)": 2,
     "Gabriel S\u00f6derh\u00e4ll": 2
+  },
+  "by_previous_holder_non_redundant": {
+    "Chance Kremer": 168,
+    "Vadim Borisov": 48,
+    "Junsik Back": 11,
+    "Henry Cohn": 11,
+    "(omitted/dominated)": 2,
+    "Gabriel S\u00f6derh\u00e4ll": 2,
+    "Antoine Jay": 1
   },
   "records": [
     {
@@ -28,6 +53,7 @@
       "gain_exact": 6.295976535064541e-06,
       "tight_contacts_1e9": 690,
       "eta_d3": 0.854702533553195,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -40,6 +66,7 @@
       "gain_exact": 7.854014877271727e-07,
       "tight_contacts_1e9": 723,
       "eta_d3": 0.8549839496785832,
+      "non_redundant": true,
       "prev_holder": "Antoine Jay, 2026."
     },
     {
@@ -52,6 +79,7 @@
       "gain_exact": 1.6417375596067112e-05,
       "tight_contacts_1e9": 831,
       "eta_d3": 0.8571956994020891,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -64,6 +92,7 @@
       "gain_exact": 1.5222374744983916e-06,
       "tight_contacts_1e9": 864,
       "eta_d3": 0.854939721068238,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -76,6 +105,7 @@
       "gain_exact": 6.320107390438826e-07,
       "tight_contacts_1e9": 920,
       "eta_d3": 0.8566270733257819,
+      "non_redundant": true,
       "prev_holder": "Junsik Back, 2026."
     },
     {
@@ -88,6 +118,7 @@
       "gain_exact": 3.1906355778877144e-06,
       "tight_contacts_1e9": 980,
       "eta_d3": 0.8556155297179957,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -100,6 +131,7 @@
       "gain_exact": 8.73857544163432e-06,
       "tight_contacts_1e9": 1002,
       "eta_d3": 0.8559396749440235,
+      "non_redundant": true,
       "prev_holder": "Junsik Back, 2026."
     },
     {
@@ -112,6 +144,7 @@
       "gain_exact": 2.2350766443739638e-06,
       "tight_contacts_1e9": 1002,
       "eta_d3": 0.8564326087862701,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -124,6 +157,7 @@
       "gain_exact": 7.611082199799804e-07,
       "tight_contacts_1e9": 1029,
       "eta_d3": 0.8563175972346933,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -136,6 +170,7 @@
       "gain_exact": 4.927820323742388e-06,
       "tight_contacts_1e9": 1047,
       "eta_d3": 0.8570645373292136,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -148,6 +183,7 @@
       "gain_exact": 4.383300165750264e-06,
       "tight_contacts_1e9": 1060,
       "eta_d3": 0.8573144964499396,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -160,7 +196,8 @@
       "gain_exact": 1.0696631054105029e-05,
       "tight_contacts_1e9": 1071,
       "eta_d3": 0.856736450236969,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Chance Kremer, 2026."
     },
     {
       "D": 3,
@@ -172,7 +209,8 @@
       "gain_exact": 5.301666747924438e-06,
       "tight_contacts_1e9": 1101,
       "eta_d3": 0.8570800196557724,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -184,6 +222,7 @@
       "gain_exact": 1.385604769962383e-06,
       "tight_contacts_1e9": 1104,
       "eta_d3": 0.8571288292082871,
+      "non_redundant": true,
       "prev_holder": "Henry Cohn, 2026."
     },
     {
@@ -196,6 +235,7 @@
       "gain_exact": 1.3948815668346432e-07,
       "tight_contacts_1e9": 1105,
       "eta_d3": 0.8569274307510371,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -208,6 +248,7 @@
       "gain_exact": 5.11594134792077e-06,
       "tight_contacts_1e9": 1119,
       "eta_d3": 0.857131461181746,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -220,6 +261,7 @@
       "gain_exact": 4.973009257323059e-06,
       "tight_contacts_1e9": 1122,
       "eta_d3": 0.8570320784293755,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -232,7 +274,8 @@
       "gain_exact": 9.878545564078076e-06,
       "tight_contacts_1e9": 1122,
       "eta_d3": 0.8575794853959067,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -244,6 +287,7 @@
       "gain_exact": 4.130244306922062e-06,
       "tight_contacts_1e9": 1131,
       "eta_d3": 0.8568788762247674,
+      "non_redundant": true,
       "prev_holder": "Henry Cohn, 2026."
     },
     {
@@ -256,6 +300,7 @@
       "gain_exact": 6.567113480720039e-06,
       "tight_contacts_1e9": 1130,
       "eta_d3": 0.8573708226290842,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -268,6 +313,7 @@
       "gain_exact": 7.815648132404852e-07,
       "tight_contacts_1e9": 1125,
       "eta_d3": 0.8573159974035347,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -280,7 +326,8 @@
       "gain_exact": 1.5153264089631547e-07,
       "tight_contacts_1e9": 1134,
       "eta_d3": 0.8570803753809747,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Chance Kremer, 2026."
     },
     {
       "D": 3,
@@ -292,6 +339,7 @@
       "gain_exact": 3.156108728798949e-06,
       "tight_contacts_1e9": 1158,
       "eta_d3": 0.8583721861391902,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -304,7 +352,8 @@
       "gain_exact": 4.263706861892696e-06,
       "tight_contacts_1e9": 1197,
       "eta_d3": 0.8585797216153547,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Chance Kremer, 2026."
     },
     {
       "D": 3,
@@ -316,6 +365,7 @@
       "gain_exact": 1.248357445420664e-06,
       "tight_contacts_1e9": 1206,
       "eta_d3": 0.8583465301537464,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -328,6 +378,7 @@
       "gain_exact": 1.5591704989108894e-06,
       "tight_contacts_1e9": 1192,
       "eta_d3": 0.8584595300666218,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -340,6 +391,7 @@
       "gain_exact": 6.402191891563097e-07,
       "tight_contacts_1e9": 1188,
       "eta_d3": 0.8584129622586015,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -352,6 +404,7 @@
       "gain_exact": 5.048292705889816e-06,
       "tight_contacts_1e9": 1236,
       "eta_d3": 0.8591694634485625,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -364,6 +417,7 @@
       "gain_exact": 3.979304152462641e-06,
       "tight_contacts_1e9": 1236,
       "eta_d3": 0.8589281474968502,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -376,6 +430,7 @@
       "gain_exact": 2.6901748372956045e-06,
       "tight_contacts_1e9": 1236,
       "eta_d3": 0.8584826077181795,
+      "non_redundant": true,
       "prev_holder": "Henry Cohn, 2026."
     },
     {
@@ -388,7 +443,8 @@
       "gain_exact": 3.8831043789351495e-06,
       "tight_contacts_1e9": 1251,
       "eta_d3": 0.8588950179386385,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -400,7 +456,8 @@
       "gain_exact": 6.9145209715977e-06,
       "tight_contacts_1e9": 219,
       "eta_d3": 0.860243253725681,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Chance Kremer, 2026."
     },
     {
       "D": 3,
@@ -412,6 +469,7 @@
       "gain_exact": 2.516601451273938e-06,
       "tight_contacts_1e9": 1248,
       "eta_d3": 0.8595155304615401,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -424,6 +482,7 @@
       "gain_exact": 5.334927826152655e-06,
       "tight_contacts_1e9": 1263,
       "eta_d3": 0.859587127046437,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -436,7 +495,8 @@
       "gain_exact": 3.54457316438995e-07,
       "tight_contacts_1e9": 1260,
       "eta_d3": 0.858869690398087,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -448,7 +508,8 @@
       "gain_exact": 4.396715631057554e-06,
       "tight_contacts_1e9": 1266,
       "eta_d3": 0.8590086591780967,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -460,6 +521,7 @@
       "gain_exact": 2.629071246966561e-06,
       "tight_contacts_1e9": 1266,
       "eta_d3": 0.8589072981497103,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -472,6 +534,7 @@
       "gain_exact": 1.1618485883277114e-05,
       "tight_contacts_1e9": 1278,
       "eta_d3": 0.8598573841423018,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -484,6 +547,7 @@
       "gain_exact": 4.464267343408362e-06,
       "tight_contacts_1e9": 1281,
       "eta_d3": 0.8596051718181126,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -496,6 +560,7 @@
       "gain_exact": 3.4356563053876474e-06,
       "tight_contacts_1e9": 1293,
       "eta_d3": 0.8597396092615034,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -508,6 +573,7 @@
       "gain_exact": 2.474527710532895e-06,
       "tight_contacts_1e9": 1299,
       "eta_d3": 0.8596925823156408,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -520,6 +586,7 @@
       "gain_exact": 8.541359529826088e-07,
       "tight_contacts_1e9": 1296,
       "eta_d3": 0.8592289880489972,
+      "non_redundant": true,
       "prev_holder": "Junsik Back, 2026."
     },
     {
@@ -532,6 +599,7 @@
       "gain_exact": 1.4232690764418891e-05,
       "tight_contacts_1e9": 1308,
       "eta_d3": 0.8600228248572792,
+      "non_redundant": true,
       "prev_holder": "Junsik Back, 2026."
     },
     {
@@ -544,6 +612,7 @@
       "gain_exact": 1.3040439426690121e-05,
       "tight_contacts_1e9": 1317,
       "eta_d3": 0.8607763567668358,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -556,6 +625,7 @@
       "gain_exact": 1.3218756244749404e-05,
       "tight_contacts_1e9": 1326,
       "eta_d3": 0.8613717710798672,
+      "non_redundant": true,
       "prev_holder": "Junsik Back, 2026."
     },
     {
@@ -568,6 +638,7 @@
       "gain_exact": 1.931265932930311e-06,
       "tight_contacts_1e9": 1323,
       "eta_d3": 0.8604583855699026,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -580,6 +651,7 @@
       "gain_exact": 2.272558484321202e-06,
       "tight_contacts_1e9": 1350,
       "eta_d3": 0.8601623968238704,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -592,6 +664,7 @@
       "gain_exact": 1.3615811010014378e-05,
       "tight_contacts_1e9": 1344,
       "eta_d3": 0.8609258565114367,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -604,6 +677,7 @@
       "gain_exact": 3.7411871692843996e-06,
       "tight_contacts_1e9": 1350,
       "eta_d3": 0.8597224300828965,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -616,6 +690,7 @@
       "gain_exact": 8.146893694350014e-06,
       "tight_contacts_1e9": 1359,
       "eta_d3": 0.8604172301582242,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -628,6 +703,7 @@
       "gain_exact": 6.679965841029259e-07,
       "tight_contacts_1e9": 1368,
       "eta_d3": 0.8612563221322904,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -640,6 +716,7 @@
       "gain_exact": 6.500088241199928e-07,
       "tight_contacts_1e9": 1359,
       "eta_d3": 0.8610058090067607,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -652,7 +729,8 @@
       "gain_exact": 2.183723607684498e-06,
       "tight_contacts_1e9": 1395,
       "eta_d3": 0.860789640123502,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -664,7 +742,8 @@
       "gain_exact": 7.019178569989219e-06,
       "tight_contacts_1e9": 1404,
       "eta_d3": 0.86086385860415,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -676,6 +755,7 @@
       "gain_exact": 6.766470144261122e-06,
       "tight_contacts_1e9": 1415,
       "eta_d3": 0.8610210548927819,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -688,6 +768,7 @@
       "gain_exact": 1.3292976031657645e-05,
       "tight_contacts_1e9": 1420,
       "eta_d3": 0.8614351216984186,
+      "non_redundant": true,
       "prev_holder": "Junsik Back, 2026."
     },
     {
@@ -700,7 +781,8 @@
       "gain_exact": 1.5063163455157274e-06,
       "tight_contacts_1e9": 1389,
       "eta_d3": 0.8603097181056361,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -712,6 +794,7 @@
       "gain_exact": 6.60588765174703e-06,
       "tight_contacts_1e9": 1419,
       "eta_d3": 0.8608452137937158,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -724,7 +807,8 @@
       "gain_exact": 6.225115227587561e-06,
       "tight_contacts_1e9": 1405,
       "eta_d3": 0.8607838677933327,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -736,6 +820,7 @@
       "gain_exact": 1.0150680967443171e-05,
       "tight_contacts_1e9": 1416,
       "eta_d3": 0.8607713949491871,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -748,7 +833,8 @@
       "gain_exact": 4.843219505148483e-06,
       "tight_contacts_1e9": 1405,
       "eta_d3": 0.8611155736430476,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -760,6 +846,7 @@
       "gain_exact": 1.3948893334262222e-06,
       "tight_contacts_1e9": 1446,
       "eta_d3": 0.8617990622237239,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -772,6 +859,7 @@
       "gain_exact": 1.0901223400241827e-06,
       "tight_contacts_1e9": 1461,
       "eta_d3": 0.8613830655199212,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -784,6 +872,7 @@
       "gain_exact": 4.984003714035117e-06,
       "tight_contacts_1e9": 1434,
       "eta_d3": 0.8612746008743033,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -796,6 +885,7 @@
       "gain_exact": 5.975392831844323e-06,
       "tight_contacts_1e9": 1461,
       "eta_d3": 0.8616203258358675,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -808,7 +898,8 @@
       "gain_exact": 8.798586466852479e-06,
       "tight_contacts_1e9": 1482,
       "eta_d3": 0.8614601238770823,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -820,6 +911,7 @@
       "gain_exact": 1.5380316551822106e-06,
       "tight_contacts_1e9": 1491,
       "eta_d3": 0.8610981449948143,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -832,6 +924,7 @@
       "gain_exact": 1.555807805361774e-06,
       "tight_contacts_1e9": 1494,
       "eta_d3": 0.8613683967269312,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -844,6 +937,7 @@
       "gain_exact": 2.2700042219516612e-06,
       "tight_contacts_1e9": 1494,
       "eta_d3": 0.8621505718426209,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -856,6 +950,7 @@
       "gain_exact": 5.50426371450869e-06,
       "tight_contacts_1e9": 1482,
       "eta_d3": 0.8618038764581852,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -868,6 +963,7 @@
       "gain_exact": 2.697376109866457e-09,
       "tight_contacts_1e9": 1500,
       "eta_d3": 0.8619383114183488,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -880,7 +976,8 @@
       "gain_exact": 4.396727498466994e-06,
       "tight_contacts_1e9": 1506,
       "eta_d3": 0.8615377382484796,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -892,7 +989,8 @@
       "gain_exact": 1.3771186437056685e-06,
       "tight_contacts_1e9": 1540,
       "eta_d3": 0.8622001719912051,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -904,6 +1002,7 @@
       "gain_exact": 4.886542658915937e-06,
       "tight_contacts_1e9": 1524,
       "eta_d3": 0.8622039741608118,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -916,7 +1015,8 @@
       "gain_exact": 4.677557336437017e-06,
       "tight_contacts_1e9": 1554,
       "eta_d3": 0.8624249363721435,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -928,7 +1028,8 @@
       "gain_exact": 6.715403087001899e-06,
       "tight_contacts_1e9": 1545,
       "eta_d3": 0.8619448619006724,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -940,6 +1041,7 @@
       "gain_exact": 5.727196733871989e-07,
       "tight_contacts_1e9": 1539,
       "eta_d3": 0.8618757498873254,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -952,6 +1054,7 @@
       "gain_exact": 1.3913038403913016e-06,
       "tight_contacts_1e9": 1527,
       "eta_d3": 0.8619558950765582,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -964,7 +1067,8 @@
       "gain_exact": 9.944238353216913e-06,
       "tight_contacts_1e9": 1560,
       "eta_d3": 0.8625392721401948,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -976,7 +1080,8 @@
       "gain_exact": 6.4357107788989865e-06,
       "tight_contacts_1e9": 1557,
       "eta_d3": 0.8622026655202497,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -988,6 +1093,7 @@
       "gain_exact": 8.021069757784005e-06,
       "tight_contacts_1e9": 1551,
       "eta_d3": 0.8628255185002431,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1000,6 +1106,7 @@
       "gain_exact": 1.927169446622683e-06,
       "tight_contacts_1e9": 1593,
       "eta_d3": 0.8617366497852147,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1012,7 +1119,8 @@
       "gain_exact": 1.979407011982556e-06,
       "tight_contacts_1e9": 1602,
       "eta_d3": 0.8621334359876753,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -1024,7 +1132,8 @@
       "gain_exact": 7.71155821105338e-06,
       "tight_contacts_1e9": 1599,
       "eta_d3": 0.8629442563694018,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -1036,6 +1145,7 @@
       "gain_exact": 1.418985582895376e-06,
       "tight_contacts_1e9": 1605,
       "eta_d3": 0.8620605259252541,
+      "non_redundant": true,
       "prev_holder": "Henry Cohn, 2026."
     },
     {
@@ -1048,6 +1158,7 @@
       "gain_exact": 8.502380407993006e-06,
       "tight_contacts_1e9": 1596,
       "eta_d3": 0.8619792031921643,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1060,6 +1171,7 @@
       "gain_exact": 4.742209790567086e-06,
       "tight_contacts_1e9": 1614,
       "eta_d3": 0.8621560479746737,
+      "non_redundant": true,
       "prev_holder": "(omitted/dominated)"
     },
     {
@@ -1072,6 +1184,7 @@
       "gain_exact": 7.719921582194501e-06,
       "tight_contacts_1e9": 1629,
       "eta_d3": 0.8639441482247388,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1084,7 +1197,8 @@
       "gain_exact": 1.668760649901686e-07,
       "tight_contacts_1e9": 1638,
       "eta_d3": 0.8631649593972945,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Chance Kremer, 2026."
     },
     {
       "D": 3,
@@ -1096,6 +1210,7 @@
       "gain_exact": 5.477520392290652e-06,
       "tight_contacts_1e9": 1611,
       "eta_d3": 0.8631331009042837,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1108,7 +1223,8 @@
       "gain_exact": 7.152052479710715e-06,
       "tight_contacts_1e9": 1635,
       "eta_d3": 0.8633824381366026,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -1120,6 +1236,7 @@
       "gain_exact": 2.179938523962435e-07,
       "tight_contacts_1e9": 1665,
       "eta_d3": 0.8627187375828982,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1132,6 +1249,7 @@
       "gain_exact": 2.424222533911129e-06,
       "tight_contacts_1e9": 1655,
       "eta_d3": 0.8629435151533167,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1144,7 +1262,8 @@
       "gain_exact": 5.795477065345335e-06,
       "tight_contacts_1e9": 1665,
       "eta_d3": 0.8631886100047055,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -1156,6 +1275,7 @@
       "gain_exact": 2.7953637020352046e-06,
       "tight_contacts_1e9": 1647,
       "eta_d3": 0.8626874659250608,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1168,6 +1288,7 @@
       "gain_exact": 5.704120662071947e-06,
       "tight_contacts_1e9": 1659,
       "eta_d3": 0.8632624862779488,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1180,6 +1301,7 @@
       "gain_exact": 2.073798557688112e-06,
       "tight_contacts_1e9": 1670,
       "eta_d3": 0.862798824194515,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1192,6 +1314,7 @@
       "gain_exact": 3.4837153488585246e-06,
       "tight_contacts_1e9": 1660,
       "eta_d3": 0.8629983954939158,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1204,6 +1327,7 @@
       "gain_exact": 6.03554540497848e-06,
       "tight_contacts_1e9": 1656,
       "eta_d3": 0.8630432762991624,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1216,6 +1340,7 @@
       "gain_exact": 1.3251805496627117e-05,
       "tight_contacts_1e9": 1665,
       "eta_d3": 0.8632328594405422,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1228,6 +1353,7 @@
       "gain_exact": 1.685735754323025e-05,
       "tight_contacts_1e9": 1680,
       "eta_d3": 0.863694845929471,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1240,6 +1366,7 @@
       "gain_exact": 5.3539183079831614e-06,
       "tight_contacts_1e9": 1680,
       "eta_d3": 0.8625899702384973,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1252,6 +1379,7 @@
       "gain_exact": 1.786753288258233e-06,
       "tight_contacts_1e9": 1695,
       "eta_d3": 0.862842995060846,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1264,7 +1392,8 @@
       "gain_exact": 3.5478279929822453e-06,
       "tight_contacts_1e9": 1690,
       "eta_d3": 0.8634963079570122,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -1276,6 +1405,7 @@
       "gain_exact": 1.4035103907606498e-06,
       "tight_contacts_1e9": 1703,
       "eta_d3": 0.8633107103235957,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1288,6 +1418,7 @@
       "gain_exact": 1.111271785837907e-05,
       "tight_contacts_1e9": 1710,
       "eta_d3": 0.8642924599643533,
+      "non_redundant": true,
       "prev_holder": "Henry Cohn, 2026."
     },
     {
@@ -1300,6 +1431,7 @@
       "gain_exact": 1.6129291590589847e-05,
       "tight_contacts_1e9": 1710,
       "eta_d3": 0.8646274738196071,
+      "non_redundant": true,
       "prev_holder": "Henry Cohn, 2026."
     },
     {
@@ -1312,6 +1444,7 @@
       "gain_exact": 2.1004014607752163e-05,
       "tight_contacts_1e9": 1710,
       "eta_d3": 0.8649526012163772,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1324,6 +1457,7 @@
       "gain_exact": 4.916389804727844e-07,
       "tight_contacts_1e9": 1700,
       "eta_d3": 0.8629869260065037,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1336,6 +1470,7 @@
       "gain_exact": 4.993469075064332e-07,
       "tight_contacts_1e9": 1710,
       "eta_d3": 0.8629470212087293,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1348,7 +1483,8 @@
       "gain_exact": 1.030825639688285e-05,
       "tight_contacts_1e9": 1713,
       "eta_d3": 0.8632717606013165,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Chance Kremer, 2026."
     },
     {
       "D": 3,
@@ -1360,6 +1496,7 @@
       "gain_exact": 1.8595109438961612e-06,
       "tight_contacts_1e9": 1725,
       "eta_d3": 0.8627566464841756,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1372,6 +1509,7 @@
       "gain_exact": 8.822151811370564e-06,
       "tight_contacts_1e9": 1715,
       "eta_d3": 0.8632908407194512,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1384,6 +1522,7 @@
       "gain_exact": 1.5356771520908501e-07,
       "tight_contacts_1e9": 1701,
       "eta_d3": 0.8627627882517771,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1396,7 +1535,8 @@
       "gain_exact": 1.2287731269808766e-06,
       "tight_contacts_1e9": 1710,
       "eta_d3": 0.8630067519658933,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -1408,6 +1548,7 @@
       "gain_exact": 2.710371374546672e-07,
       "tight_contacts_1e9": 1750,
       "eta_d3": 0.8633446267573839,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1420,7 +1561,8 @@
       "gain_exact": 7.707291005407315e-06,
       "tight_contacts_1e9": 1752,
       "eta_d3": 0.8637701886074174,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Chance Kremer, 2026."
     },
     {
       "D": 3,
@@ -1432,7 +1574,8 @@
       "gain_exact": 6.799247738042967e-07,
       "tight_contacts_1e9": 1765,
       "eta_d3": 0.8638737405747277,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -1444,6 +1587,7 @@
       "gain_exact": 2.778553659929102e-06,
       "tight_contacts_1e9": 1770,
       "eta_d3": 0.8637580098300397,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1456,7 +1600,8 @@
       "gain_exact": 5.993225541222226e-06,
       "tight_contacts_1e9": 1770,
       "eta_d3": 0.8633224505886744,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Chance Kremer, 2026."
     },
     {
       "D": 3,
@@ -1468,6 +1613,7 @@
       "gain_exact": 2.285757274048083e-06,
       "tight_contacts_1e9": 1758,
       "eta_d3": 0.8629376630501406,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1480,6 +1626,7 @@
       "gain_exact": 8.626389274048083e-06,
       "tight_contacts_1e9": 1758,
       "eta_d3": 0.8639061677224753,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1492,6 +1639,7 @@
       "gain_exact": 3.9015379660279924e-06,
       "tight_contacts_1e9": 1767,
       "eta_d3": 0.8629968844002031,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1504,6 +1652,7 @@
       "gain_exact": 3.114806061692408e-06,
       "tight_contacts_1e9": 1788,
       "eta_d3": 0.8630684457188439,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1516,6 +1665,7 @@
       "gain_exact": 1.069425650896926e-06,
       "tight_contacts_1e9": 1780,
       "eta_d3": 0.8625913425892149,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1528,7 +1678,8 @@
       "gain_exact": 5.143661785634004e-06,
       "tight_contacts_1e9": 1776,
       "eta_d3": 0.8630576720454499,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -1540,7 +1691,8 @@
       "gain_exact": 4.861349815112846e-06,
       "tight_contacts_1e9": 1791,
       "eta_d3": 0.8632499368624527,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -1552,6 +1704,7 @@
       "gain_exact": 2.424033171098669e-06,
       "tight_contacts_1e9": 1761,
       "eta_d3": 0.8639325950322805,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1564,6 +1717,7 @@
       "gain_exact": 6.416699827159516e-06,
       "tight_contacts_1e9": 1803,
       "eta_d3": 0.8639477700917707,
+      "non_redundant": true,
       "prev_holder": "Junsik Back, 2026."
     },
     {
@@ -1576,6 +1730,7 @@
       "gain_exact": 3.586733713934608e-08,
       "tight_contacts_1e9": 1824,
       "eta_d3": 0.8642584977656186,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1588,6 +1743,7 @@
       "gain_exact": 3.5384471253498225e-06,
       "tight_contacts_1e9": 1827,
       "eta_d3": 0.8639346927618983,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1600,6 +1756,7 @@
       "gain_exact": 7.913243155003249e-08,
       "tight_contacts_1e9": 1838,
       "eta_d3": 0.8638654126062976,
+      "non_redundant": true,
       "prev_holder": "Junsik Back, 2026."
     },
     {
@@ -1612,7 +1769,8 @@
       "gain_exact": 3.851432526570907e-06,
       "tight_contacts_1e9": 1824,
       "eta_d3": 0.8642043942704971,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -1624,6 +1782,7 @@
       "gain_exact": 2.6962926060164213e-07,
       "tight_contacts_1e9": 1863,
       "eta_d3": 0.8636558168967001,
+      "non_redundant": true,
       "prev_holder": "Junsik Back, 2026."
     },
     {
@@ -1636,7 +1795,8 @@
       "gain_exact": 1.2265791677896915e-06,
       "tight_contacts_1e9": 1845,
       "eta_d3": 0.8633166991486265,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -1648,6 +1808,7 @@
       "gain_exact": 1.570929142582098e-06,
       "tight_contacts_1e9": 1845,
       "eta_d3": 0.8633608365874894,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1660,6 +1821,7 @@
       "gain_exact": 1.5086038228552165e-06,
       "tight_contacts_1e9": 1851,
       "eta_d3": 0.8636488347254496,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1672,6 +1834,7 @@
       "gain_exact": 2.000079316758346e-06,
       "tight_contacts_1e9": 1827,
       "eta_d3": 0.8637452591896955,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1684,6 +1847,7 @@
       "gain_exact": 2.70911573075675e-06,
       "tight_contacts_1e9": 1848,
       "eta_d3": 0.8643452740624338,
+      "non_redundant": true,
       "prev_holder": "Gabriel S\u00f6derh\u00e4ll, 2026."
     },
     {
@@ -1696,6 +1860,7 @@
       "gain_exact": 4.5307764388017634e-06,
       "tight_contacts_1e9": 1836,
       "eta_d3": 0.8641774396147286,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1708,7 +1873,8 @@
       "gain_exact": 1.3748073438801763e-05,
       "tight_contacts_1e9": 1836,
       "eta_d3": 0.8650997207669321,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -1720,7 +1886,8 @@
       "gain_exact": 9.10752823986401e-06,
       "tight_contacts_1e9": 1872,
       "eta_d3": 0.8646273348588949,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -1732,7 +1899,8 @@
       "gain_exact": 6.190198888915863e-07,
       "tight_contacts_1e9": 1878,
       "eta_d3": 0.8635371080354093,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -1744,6 +1912,7 @@
       "gain_exact": 2.9511172275218006e-06,
       "tight_contacts_1e9": 1872,
       "eta_d3": 0.8641699339099276,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1756,6 +1925,7 @@
       "gain_exact": 9.74028457074194e-06,
       "tight_contacts_1e9": 1896,
       "eta_d3": 0.8649069279968076,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1768,6 +1938,7 @@
       "gain_exact": 4.725608189831631e-06,
       "tight_contacts_1e9": 1896,
       "eta_d3": 0.8642962706162188,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1780,6 +1951,7 @@
       "gain_exact": 5.183159870899523e-07,
       "tight_contacts_1e9": 1896,
       "eta_d3": 0.8638251002601376,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1792,6 +1964,7 @@
       "gain_exact": 4.325460109241151e-06,
       "tight_contacts_1e9": 1884,
       "eta_d3": 0.8643691443722871,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1804,6 +1977,7 @@
       "gain_exact": 3.5543646294472276e-06,
       "tight_contacts_1e9": 1848,
       "eta_d3": 0.8639974857717432,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1816,6 +1990,7 @@
       "gain_exact": 4.116658517463439e-07,
       "tight_contacts_1e9": 1908,
       "eta_d3": 0.8632214452246105,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1828,6 +2003,7 @@
       "gain_exact": 5.099591851746344e-06,
       "tight_contacts_1e9": 1908,
       "eta_d3": 0.8641243965271468,
+      "non_redundant": true,
       "prev_holder": "(omitted/dominated)"
     },
     {
@@ -1840,6 +2016,7 @@
       "gain_exact": 2.5121677577645723e-06,
       "tight_contacts_1e9": 1920,
       "eta_d3": 0.8640712767941247,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1852,6 +2029,7 @@
       "gain_exact": 7.990477586607036e-06,
       "tight_contacts_1e9": 1926,
       "eta_d3": 0.8651023088219532,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1864,7 +2042,8 @@
       "gain_exact": 2.7615360825113025e-06,
       "tight_contacts_1e9": 1941,
       "eta_d3": 0.8644063656111716,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -1876,7 +2055,8 @@
       "gain_exact": 5.147186793650395e-06,
       "tight_contacts_1e9": 1923,
       "eta_d3": 0.8644780752816491,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Chance Kremer, 2026."
     },
     {
       "D": 3,
@@ -1888,7 +2068,8 @@
       "gain_exact": 4.998254977960743e-07,
       "tight_contacts_1e9": 1911,
       "eta_d3": 0.8644934804827711,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -1900,7 +2081,8 @@
       "gain_exact": 2.7034083593520474e-06,
       "tight_contacts_1e9": 1944,
       "eta_d3": 0.8644572021757857,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -1912,6 +2094,7 @@
       "gain_exact": 9.641632504723313e-07,
       "tight_contacts_1e9": 1932,
       "eta_d3": 0.8642490851476621,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1924,6 +2107,7 @@
       "gain_exact": 1.817866522615001e-08,
       "tight_contacts_1e9": 1956,
       "eta_d3": 0.8645495754422207,
+      "non_redundant": true,
       "prev_holder": "Henry Cohn, 2026."
     },
     {
@@ -1936,6 +2120,7 @@
       "gain_exact": 3.248499720448972e-06,
       "tight_contacts_1e9": 1974,
       "eta_d3": 0.8648693066106046,
+      "non_redundant": true,
       "prev_holder": "Henry Cohn, 2026."
     },
     {
@@ -1948,6 +2133,7 @@
       "gain_exact": 1.8327545899745417e-06,
       "tight_contacts_1e9": 1950,
       "eta_d3": 0.86438680789102,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1960,6 +2146,7 @@
       "gain_exact": 2.8762215615647307e-06,
       "tight_contacts_1e9": 1985,
       "eta_d3": 0.8643564887388983,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -1972,7 +2159,8 @@
       "gain_exact": 1.2116610003351635e-06,
       "tight_contacts_1e9": 1941,
       "eta_d3": 0.8640575591205448,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -1984,6 +2172,7 @@
       "gain_exact": 5.4617940003351635e-06,
       "tight_contacts_1e9": 1941,
       "eta_d3": 0.8649294638219782,
+      "non_redundant": true,
       "prev_holder": "Gabriel S\u00f6derh\u00e4ll, 2026."
     },
     {
@@ -1996,6 +2185,7 @@
       "gain_exact": 2.1197668993127253e-06,
       "tight_contacts_1e9": 1965,
       "eta_d3": 0.8645006829466713,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2008,7 +2198,8 @@
       "gain_exact": 2.581666456611808e-10,
       "tight_contacts_1e9": 1968,
       "eta_d3": 0.8647086047555941,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Chance Kremer, 2026."
     },
     {
       "D": 3,
@@ -2020,6 +2211,7 @@
       "gain_exact": 2.6953743479971685e-08,
       "tight_contacts_1e9": 1962,
       "eta_d3": 0.8647193755488549,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2032,6 +2224,7 @@
       "gain_exact": 2.11207551071692e-06,
       "tight_contacts_1e9": 2004,
       "eta_d3": 0.8653421883816854,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2044,6 +2237,7 @@
       "gain_exact": 8.698053351216762e-07,
       "tight_contacts_1e9": 1980,
       "eta_d3": 0.8646907931058776,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2056,6 +2250,7 @@
       "gain_exact": 1.7565860315711623e-07,
       "tight_contacts_1e9": 1974,
       "eta_d3": 0.8650634496029787,
+      "non_redundant": true,
       "prev_holder": "Junsik Back, 2026."
     },
     {
@@ -2068,6 +2263,7 @@
       "gain_exact": 4.4202070258243784e-07,
       "tight_contacts_1e9": 1970,
       "eta_d3": 0.8650059452481318,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2080,6 +2276,7 @@
       "gain_exact": 1.4361916043974244e-06,
       "tight_contacts_1e9": 1985,
       "eta_d3": 0.8650540748678073,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2092,6 +2289,7 @@
       "gain_exact": 6.848632460238446e-06,
       "tight_contacts_1e9": 1970,
       "eta_d3": 0.8648473131828882,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2104,7 +2302,8 @@
       "gain_exact": 2.5360179546610136e-06,
       "tight_contacts_1e9": 1995,
       "eta_d3": 0.8648417878500858,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -2116,6 +2315,7 @@
       "gain_exact": 1.2520205392717969e-06,
       "tight_contacts_1e9": 2004,
       "eta_d3": 0.8650460444698932,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2128,6 +2328,7 @@
       "gain_exact": 9.272737315283166e-07,
       "tight_contacts_1e9": 1995,
       "eta_d3": 0.8651889483657768,
+      "non_redundant": true,
       "prev_holder": "Henry Cohn, 2026."
     },
     {
@@ -2140,6 +2341,7 @@
       "gain_exact": 3.3615140417271214e-06,
       "tight_contacts_1e9": 2028,
       "eta_d3": 0.8660805212499056,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2152,7 +2354,8 @@
       "gain_exact": 1.809769573634501e-07,
       "tight_contacts_1e9": 2010,
       "eta_d3": 0.865272821988868,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 3,
@@ -2164,6 +2367,7 @@
       "gain_exact": 2.3117352938872956e-07,
       "tight_contacts_1e9": 2019,
       "eta_d3": 0.8651341645682784,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2176,6 +2380,7 @@
       "gain_exact": 1.2555160803761386e-10,
       "tight_contacts_1e9": 2012,
       "eta_d3": 0.8644974840414534,
+      "non_redundant": true,
       "prev_holder": "Henry Cohn, 2026."
     },
     {
@@ -2188,6 +2393,7 @@
       "gain_exact": 3.373025918184969e-06,
       "tight_contacts_1e9": 2016,
       "eta_d3": 0.8648325685651295,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2200,6 +2406,7 @@
       "gain_exact": 1.7451269861668965e-06,
       "tight_contacts_1e9": 2030,
       "eta_d3": 0.8646979813995226,
+      "non_redundant": true,
       "prev_holder": "Henry Cohn, 2026."
     },
     {
@@ -2212,6 +2419,7 @@
       "gain_exact": 2.081385642595972e-06,
       "tight_contacts_1e9": 2030,
       "eta_d3": 0.8648399998733248,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2224,6 +2432,7 @@
       "gain_exact": 5.151392099441779e-05,
       "tight_contacts_1e9": 1044,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2236,7 +2445,8 @@
       "gain_exact": 2.128813384446769e-05,
       "tight_contacts_1e9": 1011,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 4,
@@ -2248,6 +2458,7 @@
       "gain_exact": 0.0001635036958444677,
       "tight_contacts_1e9": 1019,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2260,7 +2471,8 @@
       "gain_exact": 0.0002850063148444677,
       "tight_contacts_1e9": 1027,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 4,
@@ -2272,6 +2484,7 @@
       "gain_exact": 0.0004345605168444677,
       "tight_contacts_1e9": 1035,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2284,6 +2497,7 @@
       "gain_exact": 1.3202659082540741e-05,
       "tight_contacts_1e9": 1248,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026, doi:10.5281/zenodo.25018944."
     },
     {
@@ -2296,7 +2510,8 @@
       "gain_exact": 0.00012807367408254074,
       "tight_contacts_1e9": 1256,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 4,
@@ -2308,6 +2523,7 @@
       "gain_exact": 0.00025858807508254074,
       "tight_contacts_1e9": 1264,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2320,6 +2536,7 @@
       "gain_exact": 0.00040742035808254075,
       "tight_contacts_1e9": 1272,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Junsik Back, 2026."
     },
     {
@@ -2332,6 +2549,7 @@
       "gain_exact": 1.6264507435319167e-06,
       "tight_contacts_1e9": 1524,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2344,6 +2562,7 @@
       "gain_exact": 0.00012601788674353192,
       "tight_contacts_1e9": 1536,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2356,7 +2575,8 @@
       "gain_exact": 0.00015405541655812393,
       "tight_contacts_1e9": 1655,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 4,
@@ -2368,6 +2588,7 @@
       "gain_exact": 0.00020922572155812394,
       "tight_contacts_1e9": 1664,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2380,6 +2601,7 @@
       "gain_exact": 0.0003072705835581239,
       "tight_contacts_1e9": 1673,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Junsik Back, 2026."
     },
     {
@@ -2392,6 +2614,7 @@
       "gain_exact": 0.0003849351755581239,
       "tight_contacts_1e9": 1682,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2404,6 +2627,7 @@
       "gain_exact": 0.0004740944875581239,
       "tight_contacts_1e9": 1691,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2416,7 +2640,8 @@
       "gain_exact": 0.0005553082885581239,
       "tight_contacts_1e9": 1700,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 4,
@@ -2428,6 +2653,7 @@
       "gain_exact": 7.730471754795403e-06,
       "tight_contacts_1e9": 1516,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2440,6 +2666,7 @@
       "gain_exact": 0.0001303682517547954,
       "tight_contacts_1e9": 1523,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2452,6 +2679,7 @@
       "gain_exact": 0.00020042950175479542,
       "tight_contacts_1e9": 1530,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2464,6 +2692,7 @@
       "gain_exact": 3.3429408841343844e-05,
       "tight_contacts_1e9": 1,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2476,6 +2705,7 @@
       "gain_exact": 9.931812684134384e-05,
       "tight_contacts_1e9": 1,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2488,6 +2718,7 @@
       "gain_exact": 2.3698920490678464e-05,
       "tight_contacts_1e9": 1553,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2500,6 +2731,7 @@
       "gain_exact": 9.895948849067846e-05,
       "tight_contacts_1e9": 1560,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2512,7 +2744,8 @@
       "gain_exact": 0.00016262252649067846,
       "tight_contacts_1e9": 1567,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 4,
@@ -2524,6 +2757,7 @@
       "gain_exact": 0.00023922502049067846,
       "tight_contacts_1e9": 1574,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2536,6 +2770,7 @@
       "gain_exact": 0.00033396476549067846,
       "tight_contacts_1e9": 1581,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2548,7 +2783,8 @@
       "gain_exact": 1.9491145101577682e-05,
       "tight_contacts_1e9": 1737,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 4,
@@ -2560,6 +2796,7 @@
       "gain_exact": 4.915267384891343e-05,
       "tight_contacts_1e9": 1777,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2572,6 +2809,7 @@
       "gain_exact": 0.00012440422184891342,
       "tight_contacts_1e9": 1785,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2584,6 +2822,7 @@
       "gain_exact": 0.00015750556684891343,
       "tight_contacts_1e9": 1793,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2596,7 +2835,8 @@
       "gain_exact": 0.00020239414384891344,
       "tight_contacts_1e9": 1801,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 4,
@@ -2608,6 +2848,7 @@
       "gain_exact": 0.00023625532384891342,
       "tight_contacts_1e9": 1809,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2620,6 +2861,7 @@
       "gain_exact": 8.695185707441735e-05,
       "tight_contacts_1e9": 1836,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026, doi:10.5281/zenodo.25018944."
     },
     {
@@ -2632,6 +2874,7 @@
       "gain_exact": 0.00012412767307441735,
       "tight_contacts_1e9": 1845,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Junsik Back, 2026."
     },
     {
@@ -2644,6 +2887,7 @@
       "gain_exact": 0.00018521266207441735,
       "tight_contacts_1e9": 1854,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2656,6 +2900,7 @@
       "gain_exact": 0.00021538648507441735,
       "tight_contacts_1e9": 1863,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2668,6 +2913,7 @@
       "gain_exact": 2.7394214268183765e-05,
       "tight_contacts_1e9": 1917,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2680,6 +2926,7 @@
       "gain_exact": 2.2109543650162084e-06,
       "tight_contacts_1e9": 699,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2692,6 +2939,7 @@
       "gain_exact": 5.689105136501621e-05,
       "tight_contacts_1e9": 701,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2704,7 +2952,8 @@
       "gain_exact": 0.00011581149436501852,
       "tight_contacts_1e9": 703,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Chance Kremer, 2026."
     },
     {
       "D": 4,
@@ -2716,6 +2965,7 @@
       "gain_exact": 1.1578984740682797e-05,
       "tight_contacts_1e9": 2010,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2728,6 +2978,7 @@
       "gain_exact": 5.7331892740682794e-05,
       "tight_contacts_1e9": 2019,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2740,6 +2991,7 @@
       "gain_exact": 0.0001059507917406828,
       "tight_contacts_1e9": 2028,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2752,6 +3004,7 @@
       "gain_exact": 0.00017585567274068278,
       "tight_contacts_1e9": 2037,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2764,6 +3017,7 @@
       "gain_exact": 0.0001984666807406828,
       "tight_contacts_1e9": 2046,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2776,6 +3030,7 @@
       "gain_exact": 0.0002603392417406828,
       "tight_contacts_1e9": 2055,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2788,6 +3043,7 @@
       "gain_exact": 0.0002806659757406828,
       "tight_contacts_1e9": 2064,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Antoine Jay, 2026."
     },
     {
@@ -2800,6 +3056,7 @@
       "gain_exact": 0.00032118899174068277,
       "tight_contacts_1e9": 2073,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2812,6 +3069,7 @@
       "gain_exact": 0.0003707446747406828,
       "tight_contacts_1e9": 2082,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2824,6 +3082,7 @@
       "gain_exact": 0.0004014389557406828,
       "tight_contacts_1e9": 2091,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026, doi:10.5281/zenodo.25018944."
     },
     {
@@ -2836,6 +3095,7 @@
       "gain_exact": 0.0004580554377406828,
       "tight_contacts_1e9": 2100,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2848,6 +3108,7 @@
       "gain_exact": 0.0005050161007406828,
       "tight_contacts_1e9": 2109,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2860,6 +3121,7 @@
       "gain_exact": 1.79168810596538e-05,
       "tight_contacts_1e9": 2118,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2872,6 +3134,7 @@
       "gain_exact": 6.76060690596538e-05,
       "tight_contacts_1e9": 2126,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2884,6 +3147,7 @@
       "gain_exact": 9.865533505965379e-05,
       "tight_contacts_1e9": 2134,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2896,6 +3160,7 @@
       "gain_exact": 0.0001529454280596538,
       "tight_contacts_1e9": 2142,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2908,6 +3173,7 @@
       "gain_exact": 0.0002155365840596538,
       "tight_contacts_1e9": 2150,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026, doi:10.5281/zenodo.25018944."
     },
     {
@@ -2920,7 +3186,8 @@
       "gain_exact": 0.0002641898160596538,
       "tight_contacts_1e9": 2158,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 4,
@@ -2932,6 +3199,7 @@
       "gain_exact": 0.0003249684390596538,
       "tight_contacts_1e9": 2166,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2944,6 +3212,7 @@
       "gain_exact": 3.647535119366593e-06,
       "tight_contacts_1e9": 2160,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2956,6 +3225,7 @@
       "gain_exact": 3.9039367119366594e-05,
       "tight_contacts_1e9": 2169,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026, doi:10.5281/zenodo.25018944."
     },
     {
@@ -2968,6 +3238,7 @@
       "gain_exact": 9.01983301193666e-05,
       "tight_contacts_1e9": 2178,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2980,6 +3251,7 @@
       "gain_exact": 0.0001366850871193666,
       "tight_contacts_1e9": 2187,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -2992,6 +3264,7 @@
       "gain_exact": 0.0001688524171193666,
       "tight_contacts_1e9": 2196,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3004,7 +3277,8 @@
       "gain_exact": 0.0002106999391193666,
       "tight_contacts_1e9": 2205,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 4,
@@ -3016,6 +3290,7 @@
       "gain_exact": 0.0002742748081193666,
       "tight_contacts_1e9": 2214,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026, doi:10.5281/zenodo.25018944."
     },
     {
@@ -3028,6 +3303,7 @@
       "gain_exact": 0.00030819467711936657,
       "tight_contacts_1e9": 2223,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3040,6 +3316,7 @@
       "gain_exact": 8.454909577130363e-06,
       "tight_contacts_1e9": 2376,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026, doi:10.5281/zenodo.25018944."
     },
     {
@@ -3052,7 +3329,8 @@
       "gain_exact": 4.266944476683814e-06,
       "tight_contacts_1e9": 2361,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 4,
@@ -3064,6 +3342,7 @@
       "gain_exact": 2.3161704723935245e-05,
       "tight_contacts_1e9": 2504,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3076,7 +3355,8 @@
       "gain_exact": 6.9521801881109e-05,
       "tight_contacts_1e9": 2482,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026, doi:10.5281/zenodo.25018944."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 4,
@@ -3088,6 +3368,7 @@
       "gain_exact": 0.000132164830881109,
       "tight_contacts_1e9": 2490,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026, doi:10.5281/zenodo.25018944."
     },
     {
@@ -3100,6 +3381,7 @@
       "gain_exact": 1.8009173734352683e-05,
       "tight_contacts_1e9": 2795,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3112,7 +3394,8 @@
       "gain_exact": 5.386516173435268e-05,
       "tight_contacts_1e9": 2803,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 4,
@@ -3124,6 +3407,7 @@
       "gain_exact": 9.743869273435268e-05,
       "tight_contacts_1e9": 2811,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026, doi:10.5281/zenodo.25018944."
     },
     {
@@ -3136,6 +3420,7 @@
       "gain_exact": 0.00013332913173435268,
       "tight_contacts_1e9": 2819,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3148,6 +3433,7 @@
       "gain_exact": 0.00018011332873435267,
       "tight_contacts_1e9": 2827,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026, doi:10.5281/zenodo.25018944."
     },
     {
@@ -3160,6 +3446,7 @@
       "gain_exact": 0.00023843495373435268,
       "tight_contacts_1e9": 2835,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3172,6 +3459,7 @@
       "gain_exact": 1.1989862678750726e-05,
       "tight_contacts_1e9": 2811,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3184,6 +3472,7 @@
       "gain_exact": 2.7566344678750727e-05,
       "tight_contacts_1e9": 2820,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3196,6 +3485,7 @@
       "gain_exact": 5.6675912678750726e-05,
       "tight_contacts_1e9": 2829,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3208,6 +3498,7 @@
       "gain_exact": 7.930608867875072e-05,
       "tight_contacts_1e9": 2838,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3220,6 +3511,7 @@
       "gain_exact": 0.00013586285967875073,
       "tight_contacts_1e9": 2847,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3232,7 +3524,8 @@
       "gain_exact": 0.00016642805867875073,
       "tight_contacts_1e9": 2856,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 4,
@@ -3244,7 +3537,8 @@
       "gain_exact": 1.904168857386412e-05,
       "tight_contacts_1e9": 2954,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 4,
@@ -3256,6 +3550,7 @@
       "gain_exact": 4.338458757386412e-05,
       "tight_contacts_1e9": 2961,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026, doi:10.5281/zenodo.25018944."
     },
     {
@@ -3268,6 +3563,7 @@
       "gain_exact": 7.219593557386412e-05,
       "tight_contacts_1e9": 2968,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3280,6 +3576,7 @@
       "gain_exact": 0.00011309893557386412,
       "tight_contacts_1e9": 2975,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3292,6 +3589,7 @@
       "gain_exact": 0.00013444803557386412,
       "tight_contacts_1e9": 2982,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3304,7 +3602,8 @@
       "gain_exact": 0.00011959039520685047,
       "tight_contacts_1e9": 1068,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3316,6 +3615,7 @@
       "gain_exact": 0.00047609873520685047,
       "tight_contacts_1e9": 1080,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3328,6 +3628,7 @@
       "gain_exact": 7.260759018972273e-05,
       "tight_contacts_1e9": 2235,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3340,6 +3641,7 @@
       "gain_exact": 0.00018737417718972272,
       "tight_contacts_1e9": 2250,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3352,7 +3654,8 @@
       "gain_exact": 0.00022635101711516455,
       "tight_contacts_1e9": 2907,
       "eta_d3": null,
-      "prev_holder": "(omitted/dominated)"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3364,7 +3667,8 @@
       "gain_exact": 0.00025878007411516454,
       "tight_contacts_1e9": 2922,
       "eta_d3": null,
-      "prev_holder": "(omitted/dominated)"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3376,7 +3680,8 @@
       "gain_exact": 0.00027640002111516457,
       "tight_contacts_1e9": 2937,
       "eta_d3": null,
-      "prev_holder": "(omitted/dominated)"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3388,6 +3693,7 @@
       "gain_exact": 0.00028641842711516456,
       "tight_contacts_1e9": 2952,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3400,7 +3706,8 @@
       "gain_exact": 0.0002166392266238399,
       "tight_contacts_1e9": 3176,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3412,7 +3719,8 @@
       "gain_exact": 0.0002204766656238399,
       "tight_contacts_1e9": 3190,
       "eta_d3": null,
-      "prev_holder": "(omitted/dominated)"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3424,7 +3732,8 @@
       "gain_exact": 0.0003417281276238399,
       "tight_contacts_1e9": 3204,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3436,7 +3745,8 @@
       "gain_exact": 0.0003514115396238399,
       "tight_contacts_1e9": 3218,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3448,7 +3758,8 @@
       "gain_exact": 0.0003549405696238399,
       "tight_contacts_1e9": 3232,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3460,7 +3771,8 @@
       "gain_exact": 0.0003850605346238399,
       "tight_contacts_1e9": 3246,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3472,6 +3784,7 @@
       "gain_exact": 0.0004462561146238399,
       "tight_contacts_1e9": 3261,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3484,7 +3797,8 @@
       "gain_exact": 0.0004957051416238399,
       "tight_contacts_1e9": 3276,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3496,7 +3810,8 @@
       "gain_exact": 0.0005226396986238399,
       "tight_contacts_1e9": 3291,
       "eta_d3": null,
-      "prev_holder": "(omitted/dominated)"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3508,7 +3823,8 @@
       "gain_exact": 0.0005320343806238399,
       "tight_contacts_1e9": 3306,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3520,6 +3836,7 @@
       "gain_exact": 0.0005574360756238399,
       "tight_contacts_1e9": 3321,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3532,6 +3849,7 @@
       "gain_exact": 0.0005699780736238399,
       "tight_contacts_1e9": 3336,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3544,6 +3862,7 @@
       "gain_exact": 8.041403482669823e-05,
       "tight_contacts_1e9": 3070,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3556,6 +3875,7 @@
       "gain_exact": 9.175814482669823e-05,
       "tight_contacts_1e9": 3084,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3568,7 +3888,8 @@
       "gain_exact": 9.049107467274198e-06,
       "tight_contacts_1e9": 3132,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3580,6 +3901,7 @@
       "gain_exact": 1.6639736136933482e-05,
       "tight_contacts_1e9": 3066,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3592,6 +3914,7 @@
       "gain_exact": 0.00015211693113693347,
       "tight_contacts_1e9": 3081,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3604,7 +3927,8 @@
       "gain_exact": 0.0002459308291369335,
       "tight_contacts_1e9": 3096,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3616,6 +3940,7 @@
       "gain_exact": 0.0003324168201369335,
       "tight_contacts_1e9": 3111,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3628,6 +3953,7 @@
       "gain_exact": 0.00047180807213693346,
       "tight_contacts_1e9": 3126,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3640,6 +3966,7 @@
       "gain_exact": 0.0005464258611369335,
       "tight_contacts_1e9": 3141,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3652,6 +3979,7 @@
       "gain_exact": 0.0006042709061369335,
       "tight_contacts_1e9": 3156,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3664,6 +3992,7 @@
       "gain_exact": 9.829603179676864e-05,
       "tight_contacts_1e9": 3107,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3676,7 +4005,8 @@
       "gain_exact": 0.00018043747279676865,
       "tight_contacts_1e9": 3118,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3688,7 +4018,8 @@
       "gain_exact": 0.00028179397679676865,
       "tight_contacts_1e9": 3129,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3700,7 +4031,8 @@
       "gain_exact": 0.0003644732167967686,
       "tight_contacts_1e9": 3140,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3712,6 +4044,7 @@
       "gain_exact": 0.00040159979579676864,
       "tight_contacts_1e9": 3151,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3724,6 +4057,7 @@
       "gain_exact": 0.00044571772679676864,
       "tight_contacts_1e9": 3162,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3736,6 +4070,7 @@
       "gain_exact": 0.00045911635279676866,
       "tight_contacts_1e9": 3173,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3748,6 +4083,7 @@
       "gain_exact": 0.0005938287937967687,
       "tight_contacts_1e9": 3184,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3760,6 +4096,7 @@
       "gain_exact": 0.0007146833847967686,
       "tight_contacts_1e9": 3195,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3772,7 +4109,8 @@
       "gain_exact": 0.0007581929917967686,
       "tight_contacts_1e9": 3206,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3784,7 +4122,8 @@
       "gain_exact": 0.0007823470457967687,
       "tight_contacts_1e9": 3217,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3796,7 +4135,8 @@
       "gain_exact": 0.0008140683837967686,
       "tight_contacts_1e9": 3228,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3808,6 +4148,7 @@
       "gain_exact": 1.500803501027327e-05,
       "tight_contacts_1e9": 3096,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3820,6 +4161,7 @@
       "gain_exact": 2.510657301027327e-05,
       "tight_contacts_1e9": 3108,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3832,6 +4174,7 @@
       "gain_exact": 4.649944201027327e-05,
       "tight_contacts_1e9": 3120,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3844,6 +4187,7 @@
       "gain_exact": 0.00022281761001027327,
       "tight_contacts_1e9": 3132,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3856,7 +4200,8 @@
       "gain_exact": 0.00034820009501027326,
       "tight_contacts_1e9": 3144,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3868,6 +4213,7 @@
       "gain_exact": 0.00043247804501027326,
       "tight_contacts_1e9": 3156,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3880,7 +4226,8 @@
       "gain_exact": 0.0004889318440102733,
       "tight_contacts_1e9": 3168,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3892,7 +4239,8 @@
       "gain_exact": 0.0005128450690102732,
       "tight_contacts_1e9": 3180,
       "eta_d3": null,
-      "prev_holder": "(omitted/dominated)"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3904,7 +4252,8 @@
       "gain_exact": 0.0005182690840102733,
       "tight_contacts_1e9": 3192,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3916,6 +4265,7 @@
       "gain_exact": 0.0006029289720102732,
       "tight_contacts_1e9": 3204,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3928,6 +4278,7 @@
       "gain_exact": 0.0007770511450102733,
       "tight_contacts_1e9": 3216,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3940,7 +4291,8 @@
       "gain_exact": 0.0007951785460102732,
       "tight_contacts_1e9": 3228,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -3952,6 +4304,7 @@
       "gain_exact": 0.0001720177223069618,
       "tight_contacts_1e9": 3151,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3964,6 +4317,7 @@
       "gain_exact": 0.0002107596073069618,
       "tight_contacts_1e9": 3164,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3976,6 +4330,7 @@
       "gain_exact": 0.0002255710323069618,
       "tight_contacts_1e9": 3177,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -3988,6 +4343,7 @@
       "gain_exact": 0.0002842554473069618,
       "tight_contacts_1e9": 3190,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4000,6 +4356,7 @@
       "gain_exact": 0.00037369370830696183,
       "tight_contacts_1e9": 3203,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4012,6 +4369,7 @@
       "gain_exact": 0.0004504871273069618,
       "tight_contacts_1e9": 3216,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4024,6 +4382,7 @@
       "gain_exact": 0.0004942041133069618,
       "tight_contacts_1e9": 3230,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4036,6 +4395,7 @@
       "gain_exact": 0.000525288598306949,
       "tight_contacts_1e9": 3244,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4048,6 +4408,7 @@
       "gain_exact": 0.000632486917306949,
       "tight_contacts_1e9": 3258,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4060,7 +4421,8 @@
       "gain_exact": 0.000686882146306949,
       "tight_contacts_1e9": 3272,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -4072,6 +4434,7 @@
       "gain_exact": 0.0008655731933069489,
       "tight_contacts_1e9": 3286,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4084,6 +4447,7 @@
       "gain_exact": 0.0008858045973069489,
       "tight_contacts_1e9": 3300,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4096,6 +4460,7 @@
       "gain_exact": 5.429864072878974e-05,
       "tight_contacts_1e9": 3234,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4108,6 +4473,7 @@
       "gain_exact": 0.00019431592772878973,
       "tight_contacts_1e9": 3246,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4120,6 +4486,7 @@
       "gain_exact": 0.00024207588272878974,
       "tight_contacts_1e9": 3258,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4132,6 +4499,7 @@
       "gain_exact": 0.00024477369572878973,
       "tight_contacts_1e9": 3271,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4144,7 +4512,8 @@
       "gain_exact": 0.00027572761972878974,
       "tight_contacts_1e9": 3284,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -4156,6 +4525,7 @@
       "gain_exact": 0.0004106426367287897,
       "tight_contacts_1e9": 3297,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4168,6 +4538,7 @@
       "gain_exact": 0.0005533627087287897,
       "tight_contacts_1e9": 3310,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4180,6 +4551,7 @@
       "gain_exact": 0.0005882782107287897,
       "tight_contacts_1e9": 3323,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4192,6 +4564,7 @@
       "gain_exact": 0.0006586225647287898,
       "tight_contacts_1e9": 3336,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4204,6 +4577,7 @@
       "gain_exact": 3.8749375891156795e-05,
       "tight_contacts_1e9": 3260,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4216,6 +4590,7 @@
       "gain_exact": 0.0001303134278911568,
       "tight_contacts_1e9": 3268,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4228,6 +4603,7 @@
       "gain_exact": 0.0002549426308911568,
       "tight_contacts_1e9": 3277,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4240,7 +4616,8 @@
       "gain_exact": 0.0003292090398911568,
       "tight_contacts_1e9": 3285,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -4252,6 +4629,7 @@
       "gain_exact": 0.0004558048128911568,
       "tight_contacts_1e9": 3294,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4264,6 +4642,7 @@
       "gain_exact": 0.0004650838768911568,
       "tight_contacts_1e9": 3305,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4276,6 +4655,7 @@
       "gain_exact": 0.0005049348318911568,
       "tight_contacts_1e9": 3316,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4288,6 +4668,7 @@
       "gain_exact": 0.0005669178638911568,
       "tight_contacts_1e9": 3327,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4300,6 +4681,7 @@
       "gain_exact": 0.0006014224258911568,
       "tight_contacts_1e9": 3338,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4312,6 +4694,7 @@
       "gain_exact": 0.0006166048058911567,
       "tight_contacts_1e9": 3349,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4324,6 +4707,7 @@
       "gain_exact": 0.0006725242578911568,
       "tight_contacts_1e9": 3360,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4336,6 +4720,7 @@
       "gain_exact": 6.911554425521044e-05,
       "tight_contacts_1e9": 3352,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4348,6 +4733,7 @@
       "gain_exact": 0.00015829153525521045,
       "tight_contacts_1e9": 3362,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4360,6 +4746,7 @@
       "gain_exact": 0.00018821545825521043,
       "tight_contacts_1e9": 3372,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4372,7 +4759,8 @@
       "gain_exact": 0.00035037467825521044,
       "tight_contacts_1e9": 3386,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -4384,6 +4772,7 @@
       "gain_exact": 0.00038014169825521045,
       "tight_contacts_1e9": 3400,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4396,6 +4785,7 @@
       "gain_exact": 0.00047143853825521044,
       "tight_contacts_1e9": 3414,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4408,6 +4798,7 @@
       "gain_exact": 0.0005015771522552104,
       "tight_contacts_1e9": 3428,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4420,6 +4811,7 @@
       "gain_exact": 0.0005287875322552105,
       "tight_contacts_1e9": 3442,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4432,6 +4824,7 @@
       "gain_exact": 0.0006462889672552105,
       "tight_contacts_1e9": 3456,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4444,7 +4837,8 @@
       "gain_exact": 2.428395798072275e-05,
       "tight_contacts_1e9": 3441,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -4456,7 +4850,8 @@
       "gain_exact": 5.030136198072275e-05,
       "tight_contacts_1e9": 3456,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -4468,7 +4863,8 @@
       "gain_exact": 0.00010220677398072275,
       "tight_contacts_1e9": 3471,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -4480,7 +4876,8 @@
       "gain_exact": 0.00021352776398072276,
       "tight_contacts_1e9": 3486,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -4492,6 +4889,7 @@
       "gain_exact": 0.00025753193498072275,
       "tight_contacts_1e9": 3501,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4504,6 +4902,7 @@
       "gain_exact": 0.00035205239698072276,
       "tight_contacts_1e9": 3516,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4516,6 +4915,7 @@
       "gain_exact": 3.33013022204962e-06,
       "tight_contacts_1e9": 3468,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4528,6 +4928,7 @@
       "gain_exact": 0.00010997416422204962,
       "tight_contacts_1e9": 3480,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4540,6 +4941,7 @@
       "gain_exact": 0.00011616733422204961,
       "tight_contacts_1e9": 3492,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4552,6 +4954,7 @@
       "gain_exact": 0.00015661774822204962,
       "tight_contacts_1e9": 3504,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4564,7 +4967,8 @@
       "gain_exact": 0.00019018892122204961,
       "tight_contacts_1e9": 3516,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -4576,6 +4980,7 @@
       "gain_exact": 0.0003039726322220496,
       "tight_contacts_1e9": 3528,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4588,6 +4993,7 @@
       "gain_exact": 0.0003639884972220496,
       "tight_contacts_1e9": 3540,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4600,6 +5006,7 @@
       "gain_exact": 7.692561568671517e-05,
       "tight_contacts_1e9": 3576,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4612,6 +5019,7 @@
       "gain_exact": 0.00012848473768671515,
       "tight_contacts_1e9": 3588,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4624,6 +5032,7 @@
       "gain_exact": 0.00017069716368671515,
       "tight_contacts_1e9": 3600,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4636,6 +5045,7 @@
       "gain_exact": 0.00030115272068671517,
       "tight_contacts_1e9": 3612,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4648,6 +5058,7 @@
       "gain_exact": 1.791002794558485e-05,
       "tight_contacts_1e9": 3672,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4660,7 +5071,8 @@
       "gain_exact": 2.9547198634755993e-05,
       "tight_contacts_1e9": 3998,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 5,
@@ -4672,6 +5084,7 @@
       "gain_exact": 6.5326094634756e-05,
       "tight_contacts_1e9": 4010,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4684,6 +5097,7 @@
       "gain_exact": 0.000144227911634756,
       "tight_contacts_1e9": 4022,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4696,7 +5110,8 @@
       "gain_exact": 0.00016205269363475598,
       "tight_contacts_1e9": 4034,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Chance Kremer, 2026."
     },
     {
       "D": 5,
@@ -4708,6 +5123,7 @@
       "gain_exact": 0.000251633610634756,
       "tight_contacts_1e9": 4046,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4720,6 +5136,7 @@
       "gain_exact": 0.00010490039702166948,
       "tight_contacts_1e9": 421,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4732,6 +5149,7 @@
       "gain_exact": 0.00020716104202166946,
       "tight_contacts_1e9": 423,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4744,6 +5162,7 @@
       "gain_exact": 5.207506046462008e-06,
       "tight_contacts_1e9": 1931,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4756,6 +5175,7 @@
       "gain_exact": 0.000127983606046462,
       "tight_contacts_1e9": 1945,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4768,7 +5188,8 @@
       "gain_exact": 0.000438580397046462,
       "tight_contacts_1e9": 1959,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -4780,7 +5201,8 @@
       "gain_exact": 0.000700217337046462,
       "tight_contacts_1e9": 1973,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -4792,7 +5214,8 @@
       "gain_exact": 0.0010166444330464621,
       "tight_contacts_1e9": 1987,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -4804,6 +5227,7 @@
       "gain_exact": 0.001341692424046462,
       "tight_contacts_1e9": 2001,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4816,7 +5240,8 @@
       "gain_exact": 0.001576132259046462,
       "tight_contacts_1e9": 2015,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -4828,7 +5253,8 @@
       "gain_exact": 0.001680999587046462,
       "tight_contacts_1e9": 2029,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -4840,7 +5266,8 @@
       "gain_exact": 0.001753760177046462,
       "tight_contacts_1e9": 2043,
       "eta_d3": null,
-      "prev_holder": "(omitted/dominated)"
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -4852,6 +5279,7 @@
       "gain_exact": 8.782881231295472e-05,
       "tight_contacts_1e9": 5,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4864,6 +5292,7 @@
       "gain_exact": 9.715806431295472e-05,
       "tight_contacts_1e9": 5,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4876,6 +5305,7 @@
       "gain_exact": 0.00013671018131295473,
       "tight_contacts_1e9": 5,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4888,6 +5318,7 @@
       "gain_exact": 3.1030131389023046e-06,
       "tight_contacts_1e9": 3390,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4900,6 +5331,7 @@
       "gain_exact": 6.883632213890231e-05,
       "tight_contacts_1e9": 3405,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4912,6 +5344,7 @@
       "gain_exact": 0.0003345199891389023,
       "tight_contacts_1e9": 3420,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4924,7 +5357,8 @@
       "gain_exact": 0.0005674016001389023,
       "tight_contacts_1e9": 3435,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Chance Kremer, 2026."
     },
     {
       "D": 6,
@@ -4936,6 +5370,7 @@
       "gain_exact": 0.0002682089527918739,
       "tight_contacts_1e9": 3400,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4948,6 +5383,7 @@
       "gain_exact": 0.000548064925791874,
       "tight_contacts_1e9": 3415,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4960,7 +5396,8 @@
       "gain_exact": 0.0005998348087918739,
       "tight_contacts_1e9": 3430,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -4972,6 +5409,7 @@
       "gain_exact": 0.0006168154887918739,
       "tight_contacts_1e9": 3445,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4984,6 +5422,7 @@
       "gain_exact": 0.000913124750791874,
       "tight_contacts_1e9": 3460,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -4996,6 +5435,7 @@
       "gain_exact": 0.0004694854092450987,
       "tight_contacts_1e9": 3362,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5008,6 +5448,7 @@
       "gain_exact": 0.0005746670222450987,
       "tight_contacts_1e9": 3379,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5020,6 +5461,7 @@
       "gain_exact": 0.0008838670732450987,
       "tight_contacts_1e9": 3396,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5032,7 +5474,8 @@
       "gain_exact": 0.0010672408722450987,
       "tight_contacts_1e9": 3413,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -5044,6 +5487,7 @@
       "gain_exact": 0.0011007217652450987,
       "tight_contacts_1e9": 3430,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5056,6 +5500,7 @@
       "gain_exact": 0.0011212015806447025,
       "tight_contacts_1e9": 5,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5068,6 +5513,7 @@
       "gain_exact": 0.0013514912246447024,
       "tight_contacts_1e9": 5,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5080,6 +5526,7 @@
       "gain_exact": 0.0018256366616447024,
       "tight_contacts_1e9": 5,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5092,7 +5539,8 @@
       "gain_exact": 0.0018425925406447025,
       "tight_contacts_1e9": 5,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -5104,6 +5552,7 @@
       "gain_exact": 0.0018731897786447025,
       "tight_contacts_1e9": 5,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5116,6 +5565,7 @@
       "gain_exact": 0.0017765925440524771,
       "tight_contacts_1e9": 702,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5128,6 +5578,7 @@
       "gain_exact": 0.0019227931500524773,
       "tight_contacts_1e9": 704,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5140,6 +5591,7 @@
       "gain_exact": 0.0021707234590524773,
       "tight_contacts_1e9": 706,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5152,6 +5604,7 @@
       "gain_exact": 0.0023193675230524773,
       "tight_contacts_1e9": 708,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5164,6 +5617,7 @@
       "gain_exact": 0.002442964025052477,
       "tight_contacts_1e9": 710,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5176,6 +5630,7 @@
       "gain_exact": 0.0026853434340524773,
       "tight_contacts_1e9": 712,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5188,6 +5643,7 @@
       "gain_exact": 0.002803262450052477,
       "tight_contacts_1e9": 714,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5200,6 +5656,7 @@
       "gain_exact": 0.0029071368700524774,
       "tight_contacts_1e9": 716,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5212,6 +5669,7 @@
       "gain_exact": 0.0030721628890524773,
       "tight_contacts_1e9": 718,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5224,7 +5682,8 @@
       "gain_exact": 0.0032302462690524773,
       "tight_contacts_1e9": 720,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -5236,6 +5695,7 @@
       "gain_exact": 0.0017519506299809892,
       "tight_contacts_1e9": 3435,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5248,6 +5708,7 @@
       "gain_exact": 0.0018058451309809892,
       "tight_contacts_1e9": 3450,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5260,6 +5721,7 @@
       "gain_exact": 0.0019493048899809893,
       "tight_contacts_1e9": 3465,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5272,6 +5734,7 @@
       "gain_exact": 0.002195756154980989,
       "tight_contacts_1e9": 3480,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5284,6 +5747,7 @@
       "gain_exact": 0.0022671811509809895,
       "tight_contacts_1e9": 3495,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5296,6 +5760,7 @@
       "gain_exact": 0.0023776545989809893,
       "tight_contacts_1e9": 3510,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5308,6 +5773,7 @@
       "gain_exact": 0.0025163025219809895,
       "tight_contacts_1e9": 3525,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5320,6 +5786,7 @@
       "gain_exact": 0.002812705994980989,
       "tight_contacts_1e9": 3540,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5332,6 +5799,7 @@
       "gain_exact": 0.0028456283599809892,
       "tight_contacts_1e9": 3555,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5344,6 +5812,7 @@
       "gain_exact": 0.003048818570980989,
       "tight_contacts_1e9": 3570,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5356,6 +5825,7 @@
       "gain_exact": 0.0016852057232511206,
       "tight_contacts_1e9": 3458,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5368,6 +5838,7 @@
       "gain_exact": 0.0018808578462511207,
       "tight_contacts_1e9": 3476,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5380,6 +5851,7 @@
       "gain_exact": 0.0019256434602511207,
       "tight_contacts_1e9": 3494,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5392,6 +5864,7 @@
       "gain_exact": 0.0021062725122511206,
       "tight_contacts_1e9": 3512,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5404,6 +5877,7 @@
       "gain_exact": 0.0022098385482511207,
       "tight_contacts_1e9": 3530,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5416,6 +5890,7 @@
       "gain_exact": 0.0022452327242511207,
       "tight_contacts_1e9": 3548,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5428,6 +5903,7 @@
       "gain_exact": 0.002449765526251121,
       "tight_contacts_1e9": 3566,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5440,6 +5916,7 @@
       "gain_exact": 0.0024818418242511207,
       "tight_contacts_1e9": 3584,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5452,6 +5929,7 @@
       "gain_exact": 0.0026619754952511205,
       "tight_contacts_1e9": 3602,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5464,6 +5942,7 @@
       "gain_exact": 0.0027355842982511205,
       "tight_contacts_1e9": 3620,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5471,12 +5950,13 @@
       "N": 741,
       "file": "records/d6/code_6_741.csv",
       "method": "gpu_hcasc_hopf_m5_f750",
-      "baseline_cos": "0.814894878725",
+      "baseline_cos": "0.814891318481",
       "our_cos_12_up": "0.812721141843",
-      "gain_exact": 0.0021737368824154934,
+      "gain_exact": 0.0021701766384154934,
       "tight_contacts_1e9": 3574,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -5488,6 +5968,7 @@
       "gain_exact": 0.0022611575114154935,
       "tight_contacts_1e9": 3588,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5500,7 +5981,8 @@
       "gain_exact": 0.0024443140964154936,
       "tight_contacts_1e9": 3602,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -5512,6 +5994,7 @@
       "gain_exact": 0.0025698989874154937,
       "tight_contacts_1e9": 3616,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5524,7 +6007,8 @@
       "gain_exact": 0.0026943008014154936,
       "tight_contacts_1e9": 3630,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -5536,6 +6020,7 @@
       "gain_exact": 0.0027140583544154936,
       "tight_contacts_1e9": 3643,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5548,6 +6033,7 @@
       "gain_exact": 0.002973175105415494,
       "tight_contacts_1e9": 3656,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5560,7 +6046,8 @@
       "gain_exact": 0.0030550630374154937,
       "tight_contacts_1e9": 3669,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Chance Kremer, 2026."
     },
     {
       "D": 6,
@@ -5572,6 +6059,7 @@
       "gain_exact": 0.0031848419214154937,
       "tight_contacts_1e9": 3682,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5584,6 +6072,7 @@
       "gain_exact": 0.0033100189504154938,
       "tight_contacts_1e9": 3695,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5596,6 +6085,7 @@
       "gain_exact": 0.0016945351730703632,
       "tight_contacts_1e9": 3585,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5608,6 +6098,7 @@
       "gain_exact": 0.0017299620050703632,
       "tight_contacts_1e9": 3600,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5620,6 +6111,7 @@
       "gain_exact": 0.0018571902690703633,
       "tight_contacts_1e9": 3615,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5632,7 +6124,8 @@
       "gain_exact": 0.001983456541070363,
       "tight_contacts_1e9": 3630,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -5644,7 +6137,8 @@
       "gain_exact": 0.0021147448920703633,
       "tight_contacts_1e9": 3645,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -5656,7 +6150,8 @@
       "gain_exact": 0.002156313186070363,
       "tight_contacts_1e9": 3660,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -5668,6 +6163,7 @@
       "gain_exact": 0.002303340735070363,
       "tight_contacts_1e9": 3675,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5680,6 +6176,7 @@
       "gain_exact": 0.002365693566070363,
       "tight_contacts_1e9": 3690,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5692,6 +6189,7 @@
       "gain_exact": 0.002577828280070363,
       "tight_contacts_1e9": 3705,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5704,6 +6202,7 @@
       "gain_exact": 0.002636604390070363,
       "tight_contacts_1e9": 3720,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5716,6 +6215,7 @@
       "gain_exact": 0.0011001845181374138,
       "tight_contacts_1e9": 3594,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5728,6 +6228,7 @@
       "gain_exact": 0.0013283431061374138,
       "tight_contacts_1e9": 3608,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5740,6 +6241,7 @@
       "gain_exact": 0.0014557619261374138,
       "tight_contacts_1e9": 3622,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026, doi:10.5281/zenodo.25018944."
     },
     {
@@ -5752,6 +6254,7 @@
       "gain_exact": 0.0015428671671374138,
       "tight_contacts_1e9": 3636,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5764,6 +6267,7 @@
       "gain_exact": 0.0016644150791374137,
       "tight_contacts_1e9": 3650,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5776,6 +6280,7 @@
       "gain_exact": 0.0017469881101374136,
       "tight_contacts_1e9": 3664,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5788,6 +6293,7 @@
       "gain_exact": 0.0018666493101374138,
       "tight_contacts_1e9": 3678,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026, doi:10.5281/zenodo.25018944."
     },
     {
@@ -5800,6 +6306,7 @@
       "gain_exact": 0.0019320912931374138,
       "tight_contacts_1e9": 3692,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5812,6 +6319,7 @@
       "gain_exact": 0.0019761796681374137,
       "tight_contacts_1e9": 3706,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5824,6 +6332,7 @@
       "gain_exact": 0.002024175461137414,
       "tight_contacts_1e9": 3720,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5836,7 +6345,8 @@
       "gain_exact": 0.0010598028313942658,
       "tight_contacts_1e9": 3694,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -5848,6 +6358,7 @@
       "gain_exact": 0.0010934823543942659,
       "tight_contacts_1e9": 3708,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5860,6 +6371,7 @@
       "gain_exact": 0.0012966603893942658,
       "tight_contacts_1e9": 3722,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5872,6 +6384,7 @@
       "gain_exact": 0.0014107266933942658,
       "tight_contacts_1e9": 3736,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5884,6 +6397,7 @@
       "gain_exact": 0.0014870256503942657,
       "tight_contacts_1e9": 3750,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5896,6 +6410,7 @@
       "gain_exact": 0.0015695519533942659,
       "tight_contacts_1e9": 3764,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5908,6 +6423,7 @@
       "gain_exact": 0.0017668328683942659,
       "tight_contacts_1e9": 3778,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5920,6 +6436,7 @@
       "gain_exact": 0.0018127064373942659,
       "tight_contacts_1e9": 3792,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5932,6 +6449,7 @@
       "gain_exact": 0.0019288133453942658,
       "tight_contacts_1e9": 3806,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5944,6 +6462,7 @@
       "gain_exact": 0.002018826868394266,
       "tight_contacts_1e9": 3820,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5956,6 +6475,7 @@
       "gain_exact": 0.0010384439850650907,
       "tight_contacts_1e9": 3744,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5968,6 +6488,7 @@
       "gain_exact": 0.0011330432760650907,
       "tight_contacts_1e9": 3758,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5980,6 +6501,7 @@
       "gain_exact": 0.0012281972150650908,
       "tight_contacts_1e9": 3772,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -5992,6 +6514,7 @@
       "gain_exact": 0.0013236295930650907,
       "tight_contacts_1e9": 3786,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6004,6 +6527,7 @@
       "gain_exact": 0.0013365424940650907,
       "tight_contacts_1e9": 3800,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026, doi:10.5281/zenodo.25018944."
     },
     {
@@ -6016,6 +6540,7 @@
       "gain_exact": 0.0013699477840650907,
       "tight_contacts_1e9": 3814,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6028,6 +6553,7 @@
       "gain_exact": 0.0015453886830650908,
       "tight_contacts_1e9": 3828,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6040,6 +6566,7 @@
       "gain_exact": 0.0017130552630650908,
       "tight_contacts_1e9": 3842,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6052,7 +6579,8 @@
       "gain_exact": 0.0017683560330650908,
       "tight_contacts_1e9": 3856,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6064,6 +6592,7 @@
       "gain_exact": 0.0018230429140650907,
       "tight_contacts_1e9": 3870,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6076,6 +6605,7 @@
       "gain_exact": 0.0006541385457244666,
       "tight_contacts_1e9": 3785,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6088,6 +6618,7 @@
       "gain_exact": 0.0007732013237244666,
       "tight_contacts_1e9": 3800,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6100,7 +6631,8 @@
       "gain_exact": 0.0008055052017244665,
       "tight_contacts_1e9": 3815,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6112,7 +6644,8 @@
       "gain_exact": 0.0009267387607244666,
       "tight_contacts_1e9": 3830,
       "eta_d3": null,
-      "prev_holder": "Ilmari Vahteristo, New spherical codes by tuning an annealin"
+      "non_redundant": false,
+      "prev_holder": "Ilmari Vahteristo, New spherical codes by tuning an annealing solver, preprint, 2026, arXiv:2610.19988."
     },
     {
       "D": 6,
@@ -6124,6 +6657,7 @@
       "gain_exact": 0.0010743903757244667,
       "tight_contacts_1e9": 3845,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026, doi:10.5281/zenodo.25018944."
     },
     {
@@ -6136,6 +6670,7 @@
       "gain_exact": 0.0011277124857244666,
       "tight_contacts_1e9": 3860,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6148,7 +6683,8 @@
       "gain_exact": 0.0012216890067244667,
       "tight_contacts_1e9": 3875,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6160,6 +6696,7 @@
       "gain_exact": 0.0012538431067244666,
       "tight_contacts_1e9": 3890,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6172,7 +6709,8 @@
       "gain_exact": 0.0014289363137244666,
       "tight_contacts_1e9": 3905,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6184,6 +6722,7 @@
       "gain_exact": 0.0015164352967244666,
       "tight_contacts_1e9": 3920,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6196,7 +6735,8 @@
       "gain_exact": 0.0008860804735516516,
       "tight_contacts_1e9": 3835,
       "eta_d3": null,
-      "prev_holder": "Ilmari Vahteristo, New spherical codes by tuning an annealin"
+      "non_redundant": false,
+      "prev_holder": "Ilmari Vahteristo, New spherical codes by tuning an annealing solver, preprint, 2026, arXiv:2610.19988."
     },
     {
       "D": 6,
@@ -6208,6 +6748,7 @@
       "gain_exact": 0.0009617719255516516,
       "tight_contacts_1e9": 3850,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6220,6 +6761,7 @@
       "gain_exact": 0.0010467576945516516,
       "tight_contacts_1e9": 3865,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6232,6 +6774,7 @@
       "gain_exact": 0.0010863282845516517,
       "tight_contacts_1e9": 3880,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6244,7 +6787,8 @@
       "gain_exact": 0.0011135467865516517,
       "tight_contacts_1e9": 3895,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6256,6 +6800,7 @@
       "gain_exact": 0.0011457845525516515,
       "tight_contacts_1e9": 3910,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6268,7 +6813,8 @@
       "gain_exact": 0.0013562041695516515,
       "tight_contacts_1e9": 3925,
       "eta_d3": null,
-      "prev_holder": "Ilmari Vahteristo, New spherical codes by tuning an annealin"
+      "non_redundant": false,
+      "prev_holder": "Ilmari Vahteristo, New spherical codes by tuning an annealing solver, preprint, 2026, arXiv:2610.19988."
     },
     {
       "D": 6,
@@ -6280,6 +6826,7 @@
       "gain_exact": 0.0014751316705516517,
       "tight_contacts_1e9": 3940,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6292,7 +6839,8 @@
       "gain_exact": 0.0016180506115516516,
       "tight_contacts_1e9": 3955,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6304,7 +6852,8 @@
       "gain_exact": 0.0016280823935516517,
       "tight_contacts_1e9": 3970,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6316,6 +6865,7 @@
       "gain_exact": 0.00035843055462661836,
       "tight_contacts_1e9": 3894,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6328,7 +6878,8 @@
       "gain_exact": 0.00044303431762661834,
       "tight_contacts_1e9": 3908,
       "eta_d3": null,
-      "prev_holder": "Ilmari Vahteristo, New spherical codes by tuning an annealin"
+      "non_redundant": false,
+      "prev_holder": "Ilmari Vahteristo, New spherical codes by tuning an annealing solver, preprint, 2026, arXiv:2610.19988."
     },
     {
       "D": 6,
@@ -6340,7 +6891,8 @@
       "gain_exact": 0.00048664123662661837,
       "tight_contacts_1e9": 3922,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6352,7 +6904,8 @@
       "gain_exact": 0.0005884145336266184,
       "tight_contacts_1e9": 3936,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6364,7 +6917,8 @@
       "gain_exact": 0.0006828817056266183,
       "tight_contacts_1e9": 3950,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6376,7 +6930,8 @@
       "gain_exact": 0.0007322718426266184,
       "tight_contacts_1e9": 3964,
       "eta_d3": null,
-      "prev_holder": "Ilmari Vahteristo, New spherical codes by tuning an annealin"
+      "non_redundant": false,
+      "prev_holder": "Ilmari Vahteristo, New spherical codes by tuning an annealing solver, preprint, 2026, arXiv:2610.19988."
     },
     {
       "D": 6,
@@ -6388,6 +6943,7 @@
       "gain_exact": 0.0008422393356266183,
       "tight_contacts_1e9": 3978,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6400,6 +6956,7 @@
       "gain_exact": 0.0009856179796266184,
       "tight_contacts_1e9": 3992,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6412,6 +6969,7 @@
       "gain_exact": 0.0010541134656266184,
       "tight_contacts_1e9": 4006,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6424,6 +6982,7 @@
       "gain_exact": 0.0011299865586266184,
       "tight_contacts_1e9": 4020,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6436,6 +6995,7 @@
       "gain_exact": 0.00019806058645800888,
       "tight_contacts_1e9": 3935,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6448,6 +7008,7 @@
       "gain_exact": 0.0003072637884580089,
       "tight_contacts_1e9": 3950,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6460,6 +7021,7 @@
       "gain_exact": 0.0003421337394580089,
       "tight_contacts_1e9": 3965,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6472,7 +7034,8 @@
       "gain_exact": 0.00046141505745800885,
       "tight_contacts_1e9": 3980,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6484,6 +7047,7 @@
       "gain_exact": 0.0005454936094580089,
       "tight_contacts_1e9": 3995,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6496,7 +7060,8 @@
       "gain_exact": 0.0006336503144580089,
       "tight_contacts_1e9": 4010,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6508,7 +7073,8 @@
       "gain_exact": 0.0007404940044580089,
       "tight_contacts_1e9": 4025,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6520,7 +7086,8 @@
       "gain_exact": 0.0008204266484580088,
       "tight_contacts_1e9": 4040,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6532,7 +7099,8 @@
       "gain_exact": 0.0008874501804580089,
       "tight_contacts_1e9": 4055,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Chance Kremer, 2026."
     },
     {
       "D": 6,
@@ -6544,7 +7112,8 @@
       "gain_exact": 0.000996974638458009,
       "tight_contacts_1e9": 4070,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6556,6 +7125,7 @@
       "gain_exact": 3.7795908856965774e-05,
       "tight_contacts_1e9": 3944,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6568,7 +7138,8 @@
       "gain_exact": 9.389517085696578e-05,
       "tight_contacts_1e9": 3958,
       "eta_d3": null,
-      "prev_holder": "Ilmari Vahteristo, New spherical codes by tuning an annealin"
+      "non_redundant": false,
+      "prev_holder": "Ilmari Vahteristo, New spherical codes by tuning an annealing solver, preprint, 2026, arXiv:2610.19988."
     },
     {
       "D": 6,
@@ -6580,6 +7151,7 @@
       "gain_exact": 0.0001679246478569658,
       "tight_contacts_1e9": 3972,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6592,7 +7164,8 @@
       "gain_exact": 0.00027244539685696576,
       "tight_contacts_1e9": 3986,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6604,6 +7177,7 @@
       "gain_exact": 0.00034491408985696577,
       "tight_contacts_1e9": 4000,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6616,6 +7190,7 @@
       "gain_exact": 0.00045432870485696575,
       "tight_contacts_1e9": 4014,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6628,7 +7203,8 @@
       "gain_exact": 0.0004730150408569658,
       "tight_contacts_1e9": 4028,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6640,7 +7216,8 @@
       "gain_exact": 0.0005833741958569657,
       "tight_contacts_1e9": 4042,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6652,6 +7229,7 @@
       "gain_exact": 0.0006959859788569657,
       "tight_contacts_1e9": 4056,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6664,7 +7242,8 @@
       "gain_exact": 0.0007235554878569657,
       "tight_contacts_1e9": 4070,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6676,6 +7255,7 @@
       "gain_exact": 8.584950284958472e-06,
       "tight_contacts_1e9": 4050,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6688,7 +7268,8 @@
       "gain_exact": 0.00014174721428495847,
       "tight_contacts_1e9": 4065,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6700,6 +7281,7 @@
       "gain_exact": 0.00016796375128495848,
       "tight_contacts_1e9": 4080,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6712,7 +7294,8 @@
       "gain_exact": 0.00024797808328495846,
       "tight_contacts_1e9": 4095,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Chance Kremer, 2026."
     },
     {
       "D": 6,
@@ -6724,6 +7307,7 @@
       "gain_exact": 0.0003684744792849585,
       "tight_contacts_1e9": 4110,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6736,6 +7320,7 @@
       "gain_exact": 0.0003973469112849585,
       "tight_contacts_1e9": 4125,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6748,7 +7333,8 @@
       "gain_exact": 0.0004655942522849585,
       "tight_contacts_1e9": 4140,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Chance Kremer, 2026."
     },
     {
       "D": 6,
@@ -6760,7 +7346,8 @@
       "gain_exact": 0.0005645457812849585,
       "tight_contacts_1e9": 4155,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Chance Kremer, 2026."
     },
     {
       "D": 6,
@@ -6772,7 +7359,8 @@
       "gain_exact": 0.0006428073652849584,
       "tight_contacts_1e9": 4170,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Chance Kremer, 2026."
     },
     {
       "D": 6,
@@ -6784,7 +7372,8 @@
       "gain_exact": 2.223419829442512e-05,
       "tight_contacts_1e9": 4155,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6796,7 +7385,8 @@
       "gain_exact": 8.777284529442513e-05,
       "tight_contacts_1e9": 4168,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6808,6 +7398,7 @@
       "gain_exact": 0.0001813398742944251,
       "tight_contacts_1e9": 4181,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6820,7 +7411,8 @@
       "gain_exact": 0.0002690820272944251,
       "tight_contacts_1e9": 4194,
       "eta_d3": null,
-      "prev_holder": "Ilmari Vahteristo, New spherical codes by tuning an annealin"
+      "non_redundant": false,
+      "prev_holder": "Ilmari Vahteristo, New spherical codes by tuning an annealing solver, preprint, 2026, arXiv:2610.19988."
     },
     {
       "D": 6,
@@ -6832,7 +7424,8 @@
       "gain_exact": 0.00036415069929442514,
       "tight_contacts_1e9": 4207,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Chance Kremer, 2026."
     },
     {
       "D": 6,
@@ -6844,7 +7437,8 @@
       "gain_exact": 0.0004685625592944251,
       "tight_contacts_1e9": 4220,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Chance Kremer, 2026."
     },
     {
       "D": 6,
@@ -6856,6 +7450,7 @@
       "gain_exact": 0.00010155470386162214,
       "tight_contacts_1e9": 4185,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6868,7 +7463,8 @@
       "gain_exact": 0.00011556604286162214,
       "tight_contacts_1e9": 4200,
       "eta_d3": null,
-      "prev_holder": "Ilmari Vahteristo, New spherical codes by tuning an annealin"
+      "non_redundant": false,
+      "prev_holder": "Ilmari Vahteristo, New spherical codes by tuning an annealing solver, preprint, 2026, arXiv:2610.19988."
     },
     {
       "D": 6,
@@ -6880,6 +7476,7 @@
       "gain_exact": 0.00024067884086162214,
       "tight_contacts_1e9": 4215,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6892,6 +7489,7 @@
       "gain_exact": 0.0003091698798616221,
       "tight_contacts_1e9": 4230,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6904,7 +7502,8 @@
       "gain_exact": 0.00039696101986162215,
       "tight_contacts_1e9": 4245,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6916,6 +7515,7 @@
       "gain_exact": 0.0004169687048616221,
       "tight_contacts_1e9": 4260,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6928,7 +7528,8 @@
       "gain_exact": 8.038525939683005e-05,
       "tight_contacts_1e9": 4320,
       "eta_d3": null,
-      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-"
+      "non_redundant": true,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6940,6 +7541,7 @@
       "gain_exact": 2.3066555282777363e-05,
       "tight_contacts_1e9": 4342,
       "eta_d3": null,
+      "non_redundant": false,
       "prev_holder": "Chance Kremer, 2026."
     },
     {
@@ -6952,7 +7554,8 @@
       "gain_exact": 8.443685228277737e-05,
       "tight_contacts_1e9": 4356,
       "eta_d3": null,
-      "prev_holder": "Chance Kremer, 2026."
+      "non_redundant": false,
+      "prev_holder": "Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/."
     },
     {
       "D": 6,
@@ -6964,6 +7567,7 @@
       "gain_exact": 0.00017135476528277736,
       "tight_contacts_1e9": 4370,
       "eta_d3": null,
+      "non_redundant": true,
       "prev_holder": "Chance Kremer, 2026."
     }
   ]

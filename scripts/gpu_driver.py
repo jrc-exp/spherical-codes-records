@@ -6,9 +6,22 @@ import os
 from pathlib import Path
 import numpy as np
 
-NVRTC_DIRS = [
-    r"C:\Users\josep\OneDrive\Documents\projects\code_search\.venv\Lib\site-packages\nvidia\cuda_nvrtc\bin",
-]
+import sys as _sys
+
+def _discover_nvrtc_dirs() -> list[str]:
+    cands = []
+    if os.environ.get("CUDA_NVRTC_DIR"):
+        cands.append(os.environ["CUDA_NVRTC_DIR"])
+    if os.environ.get("CUDA_PATH"):
+        cands.append(os.path.join(os.environ["CUDA_PATH"], "bin"))
+    for base in (_sys.prefix, _sys.base_prefix):
+        cands.append(os.path.join(base, "Lib", "site-packages", "nvidia", "cuda_nvrtc", "bin"))
+    for entry in os.environ.get("PATH", "").split(os.pathsep):
+        if entry and os.path.isfile(os.path.join(entry, "nvrtc64_120_0.dll")):
+            cands.append(entry)
+    return [c for c in cands if c and os.path.isdir(c)]
+
+NVRTC_DIRS = _discover_nvrtc_dirs()
 
 for d in NVRTC_DIRS:
     if os.path.isdir(d):
@@ -29,7 +42,7 @@ class BlackwellCuda:
 
     def __init__(self, device_id: int = 0):
         self.cu = ctypes.WinDLL("nvcuda.dll")
-        nvrtc_path = Path(NVRTC_DIRS[0]) / "nvrtc64_120_0.dll"
+        nvrtc_path = Path(NVRTC_DIRS[0]) / "nvrtc64_120_0.dll" if NVRTC_DIRS else Path("nvrtc64_120_0.dll")
         self.nvrtc = ctypes.CDLL(str(nvrtc_path))
         self._bind()
 
