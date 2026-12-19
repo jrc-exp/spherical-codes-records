@@ -6,7 +6,7 @@
 //
 // Compile:
 //   g++ -O3 -march=znver5 -mtune=znver5 -mprefer-vector-width=512 -ffp-contract=fast -fopenmp -shared \
-//       -o spherical_codes\build\tammes_hopf_cpu.dll spherical_codes\src\tammes_hopf_cpu.cpp
+//       -o scripts\build\tammes_hopf_cpu.dll src\tammes_hopf_cpu.cpp
 
 #include <cmath>
 #include <cstdint>

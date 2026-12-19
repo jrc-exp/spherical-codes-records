@@ -23,7 +23,7 @@ import numpy as np
 
 from gpu_driver import BlackwellCuda
 
-CU_PATH = Path(__file__).resolve().parent / "src" / "tammes_blackwell.cu"
+CU_PATH = Path(__file__).resolve().parent.parent / "src" / "tammes_blackwell.cu"
 
 
 def is_sidelobe_hunter_running() -> bool:

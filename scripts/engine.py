@@ -1,4 +1,10 @@
-"""Python ctypes interface to spherical_codes/build/tammes_engine.dll + chiral orbit builders v2."""
+"""ctypes interface to the CPU engines in scripts/build/ + chiral orbit builders.
+
+tammes_v5.dll is built from src/tammes_v5.cpp (see README, "Building the solvers").
+tammes_engine.dll is the older v1 engine; its source is not part of this repository, so
+get_lib() and the functions that use it (batch_optimize_s2, batch_optimize_sym_decomp,
+batch_memetic_sym_decomp) only work where that DLL is already present.
+"""
 from __future__ import annotations
 
 import ctypes
@@ -57,6 +63,11 @@ def get_lib():
     global _LIB
     if _LIB is not None:
         return _LIB
+    if not DLL_PATH.exists():
+        raise FileNotFoundError(
+            f"{DLL_PATH} not found: the v1 engine's source is not included in this repository. "
+            "Use the v5 functions (batch_memetic_v5_decomp), built from src/tammes_v5.cpp."
+        )
     lib = ctypes.CDLL(str(DLL_PATH))
     dptr = ctypes.POINTER(ctypes.c_double)
     iptr = ctypes.POINTER(ctypes.c_int)
@@ -500,6 +511,11 @@ def batch_memetic_v5_decomp(
     return elites_out[:ne], elites_mu[:ne], G
 
 
+# Subgroups used for symmetry-breaking lifts (index in parentheses):
+# T->D2 (3), T->C3 (4), D_k->C_k (2), S_2k->C_k (2), D6->D3 (2), D6->C6 (2), D6->D2 (3),
+# I->T (5), I->D5 (6), I->D3 (10), O->T (2), O->D4 (3), O->D3 (4), D4->D2 (2), D4->C4 (2),
+# C6->C3 (2), C6->C2 (3), D2->C2 (2), S4->C2 (2), C4->C2 (2).
+# Note: S6 and S10 contain the inversion -I, so they are mirror-free but not chiral.
 SUBGROUP_MAP_S2 = {
     "I": ["T", "D5", "D3"],
     "O": ["T", "D4", "D3"],

@@ -60,6 +60,8 @@ def _worker_init():
 
 def build_hopf_group(D: int, m: int) -> tuple[np.ndarray, list[np.ndarray]]:
     """Build (m, D) float32 rotation table + exact float64 D x D matrices for Hopf L(m;1..1) or S_m(1..1)."""
+    if D % 2 == 1 and m % 2 != 0:
+        raise ValueError("odd D needs even m: the rotoreflection S_m(1,...,1) has order m only for even m")
     rot = np.zeros((m, D), dtype=np.float32)
     G = []
     n_planes = D // 2

@@ -1,0 +1,10 @@
+# Keep byte-identical LF files on every platform (the certified bytes are what verify_all.py checks).
+* text=auto eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.cpp text eol=lf
+*.cu text eol=lf
+*.zip binary

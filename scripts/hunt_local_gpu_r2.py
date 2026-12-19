@@ -36,7 +36,7 @@ from hunt_gpu_overnight import REC_GPU, certify_and_save_gpu, scan_all_records
 from slp_polish import build_point_group_s2, expand_orbits, slp_polish_sym
 
 R2_GPU_LOG = REC_GPU / "round2_local_gpu.jsonl"
-CU_V2_PATH = ROOT / "src" / "tammes_gpu_v2.cu"
+CU_V2_PATH = ROOT.parent / "src" / "tammes_gpu_v2.cu"
 
 
 def all_d4_chiral_groups(N: int) -> list[tuple[str, int, str, int, list[int] | None]]:

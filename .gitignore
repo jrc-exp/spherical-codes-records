@@ -7,3 +7,10 @@ __pycache__/
 *.exe
 .venv/
 *.tmp
+
+# local build outputs and search scratch (not part of the certified data)
+scripts/build/
+scripts/records_*/
+baselines/plain_live.txt
+baselines/cache/
+*.part

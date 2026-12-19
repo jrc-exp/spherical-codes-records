@@ -1,99 +1,109 @@
-# Spherical Codes — Chiral & Hopf-Fibration Record Improvements
+# Spherical codes: new records in dimensions 3 to 6
 
-This repository contains **243 strictly non-redundant new spherical codes** that together strictly lower **579 entries** (**3.38%** of the 17,145 entries for $3 \le D \le 32$) in Henry Cohn's *Table of spherical codes* across dimensions **$D = 3, 4, 5, 6$** ($N \le 1,024$).
+This repository holds **295 new spherical codes** (dimensions D = 3, 4, 5, 6; N ≤ 1024 points) that improve Henry Cohn's *Table of spherical codes*. Together they lower the best known value for **580 pairs (D, N)**: 295 directly, and 285 smaller N by deleting points from a larger new code. 578 of those 580 are existing rows of the table (3.37% of its 17,145 rows for 3 ≤ D ≤ 32); the other 2 are values of N that the table currently omits because a larger N already dominates them.
 
-> **Verification Standard:** Every coordinate file in [`records/`](records/) is independently verified from disk bytes in **55-digit `Decimal`** arithmetic, rounded **up** to 12 decimal places (`ROUND_CEILING`), and confirmed strictly below the effective ceiling $\min_{N' \ge N} \cos_{\text{table}}(D, N')$ from `https://spherical-codes.org/plain` (snapshot dated **2026-12-18**; max unit-norm error `2.22e-16`).
->
-> **Non-Redundant Frontier vs. Table Entries Lowered:** Following `spherical-codes.org/upload-code` conventions (where larger-$N$ codes are processed first and smaller codes dominated by a larger code are omitted), we report **both** the **243 strictly non-redundant frontier codes** and the **579 total live table entries** strictly lowered (including 336 smaller-$N$ entries lowered by point deletion from our larger frontier codes). Every row in [`RESULTS.md`](RESULTS.md) and [`certified_audit.json`](certified_audit.json) is explicitly marked `Frontier = Yes/No`.
+All comparisons are against the table snapshot `baselines/plain.txt` (spherical-codes.org/plain, 2026-12-18; SHA-256 `1c5b6009534edbfb…`). A check of the live table on the same day found no entry that supersedes any code here.
 
----
+## How the records are verified
 
-## Scoreboard Summary (Audited Live 2026-12-18)
-
-| Dimension | Non-Redundant Frontier Codes | Total Table Entries Lowered | Primary Method | Biggest Single Gain |
-|---:|---:|---:|---|---:|
-| **$D = 3$** | **178** | **183** | Mirror-free chiral point groups (`D3, D5, S6, S10, T, C5`) + subgroup symmetry breaking (`D3→C3`, `D5→C5`, `S6→C3`, `T→D2`) + `N+1 → N` cascades | **`+2.100e-05`** (`N = 857`) |
-| **$D = 4$** | **22** | **90** | Hopf fibration `L(m, 1)` ($S^1 \hookrightarrow S^3 \to S^2$), binary quaternion `Q8`, and downward cascades | **`+5.553e-04`** (`N = 510`) |
-| **$D = 5$** | **18** | **118** | Suspended Hopf rotoreflection $S_{2k}(1,1)$ with antipodal flip $x_5 \mapsto -x_5$ and downward cascades | **`+8.858e-04`** (`N = 840`) |
-| **$D = 6$** | **25** | **188** | Complex Hopf fibration `L(m; 1, 1, 1)` ($S^1 \hookrightarrow S^5 \to \mathbb{C}P^2$) at fiber orders $\cos(2\pi/m) < \mu$ and downward cascades | **`+3.310e-03`** (`N = 750`) |
-| **Total** | **243** | **579** (**3.38%** of 17,145 $D=3\dots 32$ rows) | — | — |
-
-### Breakdown by Previous Record Holder (Live 2026-12-18 Table)
-
-| Previous Record Holder (`spherical-codes.org`) | Total Entries Lowered | Non-Redundant Frontier |
-|---|---:|---:|
-| Chance Kremer | 411 | 168 |
-| Vadim Borisov | 130 | 48 |
-| Junsik Back | 13 | 11 |
-| Henry Cohn | 11 | 11 |
-| Ilmari Vahteristo | 8 | 0 |
-| Antoine Jay | 2 | 1 |
-| (omitted/dominated) | 2 | 2 |
-| Gabriel Söderhäll | 2 | 2 |
-
-### Top Improvements per Dimension
-
-- **$D = 3$:** `N=857` (`+2.100e-05`, `D5_0`), `N=842` (`+1.686e-05`, `subv5_D5_to_C5`), `N=416` (`+1.642e-05`, `r3_D3_0`), `N=856` (`+1.613e-05`, `C5_0`), `N=657` (`+1.423e-05`, `subv5_D3_to_C3`)
-- **$D = 4$:** `N=510` (`+5.553e-04`, `gpu_ext_L_17_1`), `N=722` (`+5.050e-04`, `gpu_ext_L_19_1`), `N=509` (`+4.741e-04`, `gpu_hcasc_prev_f510`), `N=721` (`+4.581e-04`, `gpu_hcasc_prev_f722`), `N=360` (`+4.346e-04`, `gpu_hopf_m15`)
-- **$D = 5$:** `N=840` (`+8.858e-04`, `colab_hopf_m12`), `N=839` (`+8.656e-04`, `colab_hc_hopf_m12_f840`), `N=816` (`+8.141e-04`, `colab_hopf_m12`), `N=828` (`+7.952e-04`, `colab_hopf_m12`), `N=815` (`+7.823e-04`, `colab_hc_hopf_m12_f816`)
-- **$D = 6$:** `N=750` (`+3.310e-03`, `gpu_hopf_m5`), `N=720` (`+3.230e-03`, `gpu_hopf_m10`), `N=749` (`+3.185e-03`, `gpu_hcasc_hopf_m5_f750`), `N=719` (`+3.072e-03`, `gpu_hcasc_hopf_m10_f720`), `N=748` (`+3.055e-03`, `gpu_hcasc_hopf_m5_f750`)
-
----
-
-## Key Mathematical & Algorithmic Methods
-
-1. **Mirror-Free Chiral Symmetry & Subgroup Escalation ($D = 3$):**
-   Mirror planes enforce $90^\circ$ grain boundaries and high-order polar disclinations on $S^2$. Restricting to crystallographically compatible mirror-free groups (`D3, D5, S6, S10, T, C5`) cuts search DOFs by 6–12×. Escalating winners and tight near-misses into index-2 chiral subgroups (`D3 → C3`, `D5/S10 → C5`, `S6 → C3`, `T → D2`) preserves favorable grain structure while unlocking extra local packing margin.
-2. **Complex & Suspended Hopf Fibrations ($D = 4, 5, 6$):**
-   - In even dimensions $D = 2n$, the cyclic Hopf action $L(m; 1, \dots, 1)$ places $m$ equally spaced points along each isometric great-circle fiber of $S^1 \hookrightarrow S^{2n-1} \to \mathbb{C}P^{n-1}$. Because intra-fiber spacing fixes nearest-neighbor cosine along each fiber at $\cos(2\pi/m)$, a necessary condition for strictly improving $\mu$ is $\cos(2\pi/m) < \mu$ (i.e., $m < 2\pi / \arccos(\mu)$ for $m \ge 3$). Choosing $m$ in this feasible regime collapses the search to packing $K = N/m$ fibers on $\mathbb{C}P^{n-1}$.
-   - In odd dimension $D = 5$, the suspended Hopf rotoreflection $S_{2k}(1, 1)$ combining $e^{2\pi i/(2k)}$ on both complex planes with the antipodal reflection $x_5 \mapsto -x_5$ acts freely on $S^4 \setminus \{(0, 0, 0, 0, \pm 1)\}$ (the two poles form a 2-point orbit) and yielded 118 lowered 5D entries (18 non-redundant frontier codes), whereas non-flip $C_m$ yielded 0.
-3. **Hardware-Tailored Solvers (`src/`):**
-   - **Zen-5 AVX-512 C++ (`src/tammes_v5.cpp`, `src/tammes_hopf_cpu.cpp`):** 8-wide FP64 AVX-512 Verlet-list Hertzian soft-sphere inflation + shifted Log-Sum-Exp L-BFGS + 16-island L3-resident memetic crossover + C++ Hertzian minimax bisection endgame, paired with persistent 16-worker `ProcessPoolExecutor` HiGHS dual-simplex (`highs-ds`) `SymSLP-SOC`.
-   - **Blackwell `sm_120` & Ada `sm_89` CUDA (`src/tammes_blackwell.cu`, `src/tammes_gpu_v2.cu`, `src/tammes_hopf_colab.cu`):** Fused shared-memory FIRE 2.0 smooth-to-sharp LSE continuation + bracketed Hertzian minimax bisection across 768–2,048 parallel trajectories per launch.
-
----
-
-## Repository Structure
-
-```text
-├── README.md                  # Overview, methodology, summary scoreboard, attributions
-├── RESULTS.md                 # Full 579-row table with untruncated live citations & Frontier flag
-├── certified_audit.json       # Machine-readable audit manifest
-├── verify_all.py              # Standalone 55-digit Decimal verifier for all records
-├── baselines/plain.txt        # Live spherical-codes.org/plain snapshot (2026-12-18)
-├── records/                   # Best certified double-precision unit-vector CSVs
-│   ├── d3/                    # 183 entries lowered (178 non-redundant frontier codes)
-│   ├── d4/                    # 90 entries lowered (22 non-redundant frontier codes)
-│   ├── d5/                    # 118 entries lowered (18 non-redundant frontier codes)
-│   └── d6/                    # 188 entries lowered (25 non-redundant frontier codes)
-├── src/                       # C++ (Zen-5 AVX-512) and CUDA (sm_120 / sm_89) kernels
-└── scripts/                   # Python search drivers, SymSLP-SOC polisher, verifier
-```
-
-## Independent Verification
-
-Requires Python 3.10+ with `numpy` (`scipy` is only required to run new searches, not to verify):
+`scripts/verify.py` reads each file byte for byte, the way spherical-codes.org/upload-code parses an upload, and decides the maximal cosine in exact integer arithmetic: for integer-scaled points the comparison with a twelve-decimal value k/10¹² is ⟨xᵢ, xⱼ⟩²·10²⁴ versus k²·|xᵢ|²|xⱼ|². The value reported is that cosine rounded **up** to twelve decimals, as the table prints it. A record must be strictly below the effective table value min over N′ ≥ N of cos(D, N′), which is the site's acceptance rule ("including values derived from other entries"). A float64 Gram matrix is used only to shortlist pairs, with a margin (10⁻⁹) far above float64 rounding error.
 
 ```bash
-# Verify all 579 CSVs to 55-digit Decimal against the included 2026-12-18 snapshot:
-python verify_all.py
-
-# Or re-sync live spherical-codes.org/plain and verify against the current live table:
-python verify_all.py --live
+python verify_all.py          # all records against the committed snapshot (needs Python 3.10+ and numpy)
+python verify_all.py --live   # against the live table, downloaded to baselines/plain_live.txt (snapshot untouched)
 ```
 
----
+`verify_all.py` also checks the upload format (UTF-8, at most 128 characters per coordinate, at most 8 MiB per file, 3 ≤ D ≤ 32, 2D < N ≤ 1024), that every cosine equals the value in `certified_audit.json`, and that the non-redundant set follows the site's rule: within an upload, larger codes are processed first and a code made redundant by a larger one is skipped.
 
-## Attributions & References
+## Scoreboard
 
-- **Author & Compute:** Joseph Ryan Crawford (local AMD Ryzen 7 9800X3D + NVIDIA RTX 5070 Ti; Google Colab NVIDIA L4), developed with AI-assisted optimization and engineering.
-- **Benchmark Data Set:** Henry Cohn, *Table of spherical codes*, DSpace@MIT, `https://dspace.mit.edu/handle/1721.1/153543` (maintained by Henry Cohn; web interface at `https://spherical-codes.org/`). Per the site's citation instructions, the DSpace@MIT archival handle is cited here as the canonical reference for the table.
-- **Prior Record Holders Credited in [`RESULTS.md`](RESULTS.md) (verbatim from the 2026-12-18 live table):**
-  - **Chance Kremer:** `Chance Kremer, 2026.` and `Chance Kremer, 2026, doi:10.5281/zenodo.25018944.`
-  - **Vadim Borisov:** `Vadim Borisov, 2026, https://numaro.tech/research/spherical-codes/.`
-  - **Junsik Back:** `Junsik Back, 2026.`
-  - **Henry Cohn:** `Henry Cohn, 2026.`
-  - **Ilmari Vahteristo:** *New spherical codes by tuning an annealing solver*, preprint, 2026, `arXiv:2610.19988`.
-  - **Antoine Jay:** `Antoine Jay, 2026.`
-  - **Gabriel Söderhäll:** `Gabriel Söderhäll, 2026.`
-- **Open-Source Libraries & Toolchains:** NumPy, SciPy / HiGHS dual-simplex LP solver, MinGW-W64 GCC (OpenMP / AVX-512), and NVIDIA CUDA / NVRTC.
+| D | New codes (non-redundant) | Values of N lowered | Existing rows lowered | Construction | Largest gains |
+|---:|---:|---:|---:|---|---|
+| 3 | 178 | 183 | 181 | Mirror-free point groups C5, D3, D5, T, S6, S10, then symmetry-breaking lifts to subgroups | N=857 (+2.100e-05), N=842 (+1.686e-05), N=416 (+1.642e-05) |
+| 4 | 32 | 91 | 91 | Lens-space (Hopf) actions L(m; 1, 1) and the quaternion group Q8 | N=510 (+5.553e-04), N=722 (+5.050e-04), N=509 (+4.741e-04) |
+| 5 | 27 | 118 | 118 | Rotoreflection (z1, z2, x5) -> (w z1, w z2, -x5), w = exp(2 pi i / m), m even | N=840 (+8.858e-04), N=839 (+8.656e-04), N=816 (+8.141e-04) |
+| 6 | 58 | 188 | 188 | Lens-space (Hopf) action L(m; 1, 1, 1) | N=750 (+3.310e-03), N=720 (+3.230e-03), N=749 (+3.185e-03) |
+| **Total** | **295** | **580** | **578** | | |
+
+### Previous record holders (verbatim references from the table)
+
+| Previous holder | Values lowered | Non-redundant codes |
+|---|---:|---:|
+| Chance Kremer | 414 | 211 |
+| Vadim Borisov | 130 | 58 |
+| Junsik Back | 13 | 11 |
+| Henry Cohn | 11 | 11 |
+| Ilmari Vahteristo | 8 | 1 |
+| Antoine Jay | 2 | 1 |
+| Gabriel Söderhäll | 2 | 2 |
+
+The full reference strings, per row, are in `RESULTS.md` and `certified_audit.json`.
+
+## Constructions
+
+**D = 3.** Starting codes are invariant under a finite point group with no mirror planes: the rotation groups C5, D3, D5 and T, and the rotoreflection groups S6 and S10. S6 and S10 contain the inversion x ↦ −x, so they are not chiral; they simply have no reflection planes. Imposing a group of order |G| divides the number of free parameters by |G| (5 to 12 here). Good symmetric codes are then re-optimized under a subgroup, which frees more parameters: D3 → C3, D5 → C5, S6 → C3, S10 → C5 and D2 → C2 (index 2) and T → D2 (index 3). Many D = 3 records are C3-symmetric codes obtained this way.
+
+**Even D = 2n (D = 4, 6).** The cyclic group generated by z ↦ e^{2πi/m} z on ℂⁿ (the lens-space action L(m; 1, …, 1)) acts freely on S^{2n−1}; each orbit is m equally spaced points on one fiber of the Hopf map S^{2n−1} → ℂP^{n−1}. Two points on the same fiber have cosine cos(2π/m), so a record needs ⌈cos(2π/m)⌉₁₂ below the table value. Two orbits through z and w come closest at max_k Re(e^{2πik/m}⟨z, w⟩), which depends on the phase of ⟨z, w⟩ and not only on |⟨z, w⟩|: the search is a packing problem on the lens space S^{2n−1}/ℤ_m, which approaches a packing of points in ℂP^{n−1} only as m grows. In D = 4 the quaternion group Q8, which also acts freely on S³, gave a few records.
+
+**D = 5.** The generator g(z₁, z₂, x₅) = (ωz₁, ωz₂, −x₅) with ω = e^{2πi/m} and m even has order m. It acts freely away from the two poles (0, 0, 0, 0, ±1), which it swaps; x₅ ↦ −x₅ is a reflection, so g is a rotoreflection. All D = 5 records come from this family; in our runs the plain rotation (ωz₁, ωz₂, x₅) produced none.
+
+**Final polish.** Every non-redundant code was then checked without any symmetry constraint by sequential linear programming on the near-active pairs (`scripts/final_polish.py`), accepting a step only if the true maximal cosine drops, and polished where that helped. For Hopf codes whose cosine was exactly the fiber value cos(2π/m), the fibers were first twisted off their great circles (the intra-fiber cosine then drops at second order, which a linear step cannot see). This pass lowered 49 codes; see `polish_log.json`.
+
+These are computational records. Codes generated as orbits of a finite group go back to Slepian's group codes (D. Slepian, *Group codes for the Gaussian channel*, Bell System Tech. J. 47 (1968), 575–602, doi:10.1002/j.1538-7305.1968.tb02486.x); Hopf-fibration constructions of spherical codes appear in H. K. Miyamoto, S. I. R. Costa and H. N. Sá Earp, *Constructive spherical codes by Hopf foliations* (arXiv:2008.10728), and the Hopf structure of good codes on S³ is discussed in B. Ballinger, G. Blekherman, H. Cohn, N. Giansiracusa, E. Kelly and A. Schürmann, *Experimental study of energy-minimizing point configurations on spheres*, doi:10.1080/10586458.2009.10129052.
+
+## Repository layout
+
+```text
+README.md               this file
+RESULTS.md              one row per record (generated by scripts/build_audit.py)
+certified_audit.json    machine-readable audit (generated by scripts/build_audit.py)
+polish_log.json         codes changed by the final polish
+verify_all.py           exact re-verification of every record
+baselines/plain.txt     table snapshot used for all comparisons
+baselines/table_refs.json  the table's reference text for each baseline row
+records/d3 … d6/        the codes, one CSV per (D, N)
+records/provenance.json   search method that produced each non-redundant code
+submission/             the non-redundant codes packaged for spherical-codes.org/upload-code
+scripts/                verifier, audit builder, cascade and polish tools, search drivers
+src/                    C++ (AVX-512) and CUDA solvers used by the search drivers
+```
+
+## Regenerating the audit
+
+```bash
+python scripts/final_polish.py 4,360 4,703:19      # optional: polish codes (needs scipy); ":m" twists Hopf fibers of order m
+python scripts/make_cascades.py                    # rebuild the smaller-N codes by point deletion
+python scripts/build_audit.py                      # recompute certified_audit.json and RESULTS.md
+python verify_all.py
+```
+
+## Building the search solvers
+
+Verification needs only numpy. The search drivers need numpy and scipy and were run on Windows (MinGW-w64 GCC, CUDA 12) and on Google Colab (Linux). They are research scripts: paths and settings are those of the original runs.
+
+```bash
+# CPU engines (AVX-512; adjust -march for your CPU). Output goes to scripts/build/, which the drivers load.
+g++ -O3 -march=znver5 -mtune=znver5 -mprefer-vector-width=512 -ffp-contract=fast -fopenmp -mstackrealign -shared -o scripts/build/tammes_v5.dll src/tammes_v5.cpp
+g++ -O3 -march=znver5 -fopenmp -shared -o scripts/build/tammes_4d.dll src/tammes_4d.cpp
+g++ -O3 -march=znver5 -mtune=znver5 -mprefer-vector-width=512 -ffp-contract=fast -fopenmp -shared -o scripts/build/tammes_hopf_cpu.dll src/tammes_hopf_cpu.cpp
+# On Linux use .so instead of .dll and add -fPIC, and change the DLL paths at the top of engine.py, hunt_d4.py and hunt_cpu_hopf_odd.py.
+
+# Colab / Linux GPU libraries (copy the src/ file and the scripts into /content/sphcodes first):
+nvcc -O3 -arch=sm_89 --use_fast_math --shared -Xcompiler -fPIC tammes_gpu_v2_linux.cu -o libtammes_gpu.so   # colab_sph_runner.py
+nvcc -O3 -arch=sm_89 --use_fast_math --shared -Xcompiler -fPIC tammes_hopf_colab.cu  -o libtammes_hopf.so  # colab_hopf_runner.py
+```
+
+The Windows GPU drivers (`gpu_engine.py`, `hunt_gpu_*.py`, `hunt_local_gpu_r2.py`) compile `src/tammes_blackwell.cu` and `src/tammes_gpu_v2.cu` at run time with NVRTC through `gpu_driver.py`, which loads `nvcuda.dll` and so runs on Windows only. The older v1 CPU engine (`tammes_engine.dll`, used by a few functions in `engine.py`) is not included. Search output is written to `scripts/records_*/` (git-ignored); certified records are copied into `records/` by hand and rechecked with the steps above.
+
+## Uploading
+
+`submission/frontier_codes.zip` (built by `scripts/package_submission.py`) contains the 295 non-redundant codes (LF line endings, one point per line), and `submission/manifest.csv` lists their values; `submission/REFERENCE.md` has upload notes. Only these codes need uploading: the site skips a code that a larger code in the same upload makes redundant. Re-run `python verify_all.py --live` right before uploading; the smallest margins are about 10⁻¹⁰ (see `RESULTS.md`).
+
+## Attributions
+
+- **Author and compute:** Joseph Ryan Crawford (AMD Ryzen 7 9800X3D and NVIDIA RTX 5070 Ti; Google Colab NVIDIA L4), with AI-assisted engineering.
+- **Table:** Henry Cohn, *Table of spherical codes*, data set, MIT DSpace, 2024, https://hdl.handle.net/1721.1/153543 (web interface: https://spherical-codes.org/). The site asks that the data set, not the web page, be cited.
+- **Previous records:** each row of `RESULTS.md` quotes the table's reference for the entry it improves, verbatim. These include Chance Kremer (2026; doi:10.5281/zenodo.25018944 for some entries), Vadim Borisov (2026, https://numaro.tech/research/spherical-codes/), Junsik Back, Henry Cohn, Ilmari Vahteristo (*New spherical codes by tuning an annealing solver*, preprint, 2026, arXiv:2610.19988), Antoine Jay and Gabriel Söderhäll.
+- **Software:** NumPy, SciPy (HiGHS), MinGW-w64 GCC with OpenMP, NVIDIA CUDA and NVRTC.
+
+No license has been chosen for this repository yet.

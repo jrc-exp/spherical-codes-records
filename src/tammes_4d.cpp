@@ -11,7 +11,7 @@
 //   Memetic GA: Hopf-latitude (|z1|^2) symmetry-preserving crossover + targeted active-contact mutations!
 //
 // Build:
-//   g++ -O3 -march=znver5 -fopenmp -shared -o spherical_codes/build/tammes_4d.dll spherical_codes/src/tammes_4d.cpp
+//   g++ -O3 -march=znver5 -fopenmp -shared -o scripts/build/tammes_4d.dll src/tammes_4d.cpp
 
 #include <algorithm>
 #include <cmath>

@@ -18,7 +18,7 @@
 //     - Drives top elites from ~1e-5 down to ~1e-8..1e-10 INSIDE 16-thread C++ before HiGHS SymSLP-SOC!
 //
 // Build (Windows MinGW GCC 16, Zen 5):
-//   g++ -O3 -march=znver5 -mtune=znver5 -mprefer-vector-width=512 -ffp-contract=fast -fopenmp -mstackrealign -shared -o spherical_codes/build/tammes_v5.dll spherical_codes/src/tammes_v5.cpp
+//   g++ -O3 -march=znver5 -mtune=znver5 -mprefer-vector-width=512 -ffp-contract=fast -fopenmp -mstackrealign -shared -o scripts/build/tammes_v5.dll src/tammes_v5.cpp
 
 #include <algorithm>
 #include <cmath>
