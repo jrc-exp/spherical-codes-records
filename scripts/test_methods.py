@@ -9,6 +9,7 @@ import numpy as np
 
 from generate_codes import punctures
 from polish_codes import CHECKS, bound, load_code, normalize, polish, write_code
+from symplectic_frames import assign, construct, demo_layout, design_and_frames, symplectic_labels
 from verify import array_to_tokens
 
 
@@ -33,6 +34,26 @@ class MethodTests(unittest.TestCase):
         for points, _, indices in variants:
             self.assertEqual(points.shape, (20, 5))
             np.testing.assert_allclose(points, np.delete(x, indices, axis=0))
+
+    def test_frame_pairing(self):
+        core, frames, graph = design_and_frames()
+        self.assertEqual(core.shape, (512, 16))
+        self.assertEqual(frames.shape, (63, 32, 16))
+        self.assertTrue(np.all(graph.sum(1) == 32))
+        ids, form = symplectic_labels(graph)
+        np.testing.assert_array_equal(form[np.ix_(ids, ids)], graph)
+        # Seven pairwise unbiased frames fit. Eight would require a binary
+        # Gram matrix of rank eight in a six-dimensional symplectic space.
+        adjacent = np.ones((8, 8), dtype=bool) ^ np.eye(8, dtype=bool)
+        seven_ids = assign(adjacent[:7, :7], form)
+        np.testing.assert_array_equal(form[np.ix_(seven_ids, seven_ids)], adjacent[:7, :7])
+        self.assertIsNone(assign(adjacent, form))
+
+    def test_frame_lift(self):
+        points, labels = construct(demo_layout(), 0.333333333334)
+        self.assertEqual(len(set(labels)), 12)
+        self.assertEqual(points.shape, (512 + 12 * 32, 19))
+        self.assertEqual(bound(array_to_tokens(points)), 333_333_333_334)
 
     def test_csv_round_trip(self):
         with tempfile.TemporaryDirectory() as folder:

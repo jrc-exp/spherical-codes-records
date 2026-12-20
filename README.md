@@ -1,46 +1,72 @@
 # Spherical codes
 
-**2026-12-20 12:57:15 UTC**
+**2026-12-20 14:10:15 UTC**
 
 | Dimension | Accepted and listed | Total entries | Share |
 |---:|---:|---:|---:|
-| **All** | **14,535** | **18,824** | **77.22%** |
+| **All** | **14,608** | **18,899** | **77.30%** |
 | 3 | 450 | 1,018 | 44.20% |
-| 4 | 567 | 1,007 | 56.31% |
-| 5 | 670 | 981 | 68.30% |
-| 6 | 724 | 936 | 77.35% |
-| 7 | 517 | 740 | 69.86% |
-| 8 | 634 | 882 | 71.88% |
-| 9 | 512 | 670 | 76.42% |
-| 10 | 357 | 555 | 64.32% |
-| 11 | 539 | 711 | 75.81% |
-| 12 | 622 | 751 | 82.82% |
-| 13 | 535 | 658 | 81.31% |
-| 14 | 511 | 633 | 80.73% |
-| 15 | 308 | 448 | 68.75% |
+| 4 | 568 | 1,008 | 56.35% |
+| 5 | 672 | 983 | 68.36% |
+| 6 | 728 | 940 | 77.45% |
+| 7 | 519 | 742 | 69.95% |
+| 8 | 635 | 883 | 71.91% |
+| 9 | 513 | 671 | 76.45% |
+| 10 | 363 | 561 | 64.71% |
+| 11 | 538 | 710 | 75.77% |
+| 12 | 627 | 756 | 82.94% |
+| 13 | 537 | 661 | 81.24% |
+| 14 | 518 | 640 | 80.94% |
+| 15 | 316 | 455 | 69.45% |
 | 16 | 403 | 506 | 79.64% |
 | 17 | 350 | 448 | 78.13% |
 | 18 | 408 | 517 | 78.92% |
-| 19 | 378 | 469 | 80.60% |
-| 20 | 175 | 283 | 61.84% |
+| 19 | 383 | 474 | 80.80% |
+| 20 | 177 | 285 | 62.11% |
 | 21 | 49 | 137 | 35.77% |
-| 22 | 85 | 182 | 46.70% |
+| 22 | 88 | 185 | 47.57% |
 | 23 | 219 | 309 | 70.87% |
-| 24 | 404 | 511 | 79.06% |
-| 25 | 611 | 680 | 89.85% |
-| 26 | 713 | 770 | 92.60% |
-| 27 | 702 | 744 | 94.35% |
-| 28 | 654 | 694 | 94.24% |
-| 29 | 629 | 672 | 93.60% |
-| 30 | 586 | 624 | 93.91% |
-| 31 | 548 | 582 | 94.16% |
-| 32 | 675 | 704 | 95.88% |
+| 24 | 408 | 515 | 79.22% |
+| 25 | 619 | 688 | 89.97% |
+| 26 | 718 | 775 | 92.65% |
+| 27 | 716 | 758 | 94.46% |
+| 28 | 641 | 682 | 93.99% |
+| 29 | 618 | 661 | 93.49% |
+| 30 | 587 | 626 | 93.77% |
+| 31 | 557 | 591 | 94.25% |
+| 32 | 683 | 712 | 95.93% |
 | 52 | 0 | 1 | 0.00% |
 | 64 | 0 | 1 | 0.00% |
 
 Each count includes only [table entries](https://spherical-codes.org/) credited to Joseph Ryan Crawford that match an accepted submission by dimension, point count, and score. Each size counts once.
 
-We used symmetric constructions, random starts, and point deletion. We also refined published configurations from the [Table of spherical codes](https://hdl.handle.net/1721.1/153543) and [contributor archives](https://doi.org/10.5281/zenodo.25018944). The solvers minimize the largest pairwise cosine. Exact arithmetic verifies each reported score. These are numerical bounds.
+## Algebraic search
+
+We minimized the largest cosine between distinct points, using symmetry to reduce the number of variables and then relaxing it to improve the spacing.
+
+- **Group orbits.** We optimized one representative per orbit, then [relaxed the symmetry](scripts/hunt_v5_round2.py). Passing from the dihedral group $D_3$ to its cyclic subgroup $C_3$ splits a generic orbit of six points into two independently movable triples.
+- **Hopf fibers.** We placed points at equal phase intervals on [Hopf circles](https://arxiv.org/abs/2008.10728). When neighboring points on a circle limited the spacing, we [twisted them off the circle](scripts/final_polish.py) in an orthogonal direction. A suitable twist lowers their cosine at second order, even when its first derivative vanishes.
+- **Binary symplectic geometry.** We recovered a $(16,6,2)$ block design from Ericson and Zinoviev’s configuration in the [table archive](https://hdl.handle.net/1721.1/153543). Its parity constraints gave us 2,016 additional directions in 63 orthonormal bases with both signs. [Six-bit labels](scripts/symplectic_frames.py) tell us which bases can sit close together. We alternated this discrete choice with continuous optimization of the layers.
+- **Finite geometry.** In a separate experiment, we used lines of the [projective plane over four elements](https://arxiv.org/abs/math/0607448) to choose signed vectors. We ordered their motions so each tangent step only had to avoid increasing inner products with later contacts to first order. Smaller subsequent moves preserved the gaps already opened.
+
+<details>
+<summary>How the six-bit reduction works</summary>
+
+A layer sends every unit vector $u$ in a signed basis to $(a_i u,b_i)$ with $a_i>0$ and $a_i^2+\lVert b_i\rVert^2=1$. The largest cosine between two layers is
+
+$$
+b_i\cdot b_j+a_i a_j c_{ij}.
+$$
+
+For distinct full bases, the maximum dot product $c_{ij}$ between their signed vectors is either $1/4$ or $1/2$. Join the pairs with value $1/4$. Their adjacency matrix has rank six over $\mathbb F_2$. Six independent columns label the bases by all 63 nonzero six-bit words. The generator checks that adjacency is a nondegenerate alternating bilinear form on these labels, giving the [symplectic graph](https://link.springer.com/article/10.1007/s10623-015-0127-x).
+
+If $1/2$ would put a pair above the target but $1/4$ fits, the labels must be adjacent. We search for compatible assignments, skip choices related by symmetries fixing the labels already assigned, and check every pair after expanding the code.
+
+Run `python scripts/symplectic_frames.py layers.csv` with NumPy to try an icosahedral layout. The example needs no compiler or downloads.
+
+</details>
+
+We also used random starts, point deletion, and refinement of published configurations from the [Table of spherical codes](https://hdl.handle.net/1721.1/153543) and [contributor archives](https://doi.org/10.5281/zenodo.25018944). Exact arithmetic verifies the scores of the resulting coordinates. These bounds do not establish optimality.
 
 [Generate candidates](scripts/generate_codes.py) · [Refine a code](scripts/polish_codes.py) · [Verify scores](scripts/verify.py) · [Original December 18 audit](https://github.com/jrc-exp/spherical-codes-records/blob/fecd116ebaa93f5999628443770a42bb43602ed5/README.md)
 
